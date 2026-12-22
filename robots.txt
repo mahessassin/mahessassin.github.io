@@ -1,0 +1,5 @@
+# aksara.terus.in · © 2026 Mahesa Muhammad Elba
+User-agent: *
+Allow: /
+
+Sitemap: https://aksara.terus.in/sitemap.xml

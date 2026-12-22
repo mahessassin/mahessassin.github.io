@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aksara · alih aksara Nusantara</title>
+<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Mulai dari aksara Sunda.">
+<meta name="author" content="Mahesa Muhammad Elba">
+<link rel="canonical" href="https://aksara.terus.in/">
+<link rel="icon" type="image/png" sizes="32x32" href="/sunda/ikon/favicon-32.png">
+<link rel="apple-touch-icon" href="/sunda/ikon/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aksara · alih aksara Nusantara">
+<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Mulai dari aksara Sunda.">
+<meta property="og:url" content="https://aksara.terus.in/">
+<meta property="og:image" content="https://aksara.terus.in/sunda/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Sunda Pasangan';src:url('/sunda/fonts/SundaPasanganVariable.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B80-1BBF,U+1CC0-1CC7}
+:root{color-scheme:light dark;
+ --hero:light-dark(#e3eade,#141e18);--aksen:light-dark(#4d7c5f,#a3cdb0);--aksen-ink:light-dark(#ffffff,#10201a);
+ --bg:light-dark(#f6f4ee,#0f1712);--card:light-dark(#fdfcf8,#17221c);--ink:light-dark(#24372d,#e6ede6);
+ --soft:light-dark(#6c7a70,#a3b3a7);--line:light-dark(#dfe4d6,#2a3a30);--hover:light-dark(#eef3ea,#1e2c24);
+ --serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+.aks{font-family:'Sunda Pasangan','Noto Sans Sundanese',sans-serif}
+.wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
+header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
+.salam{margin:0;color:var(--soft);font-size:14px;letter-spacing:.02em;display:flex;align-items:baseline;gap:12px}
+.salam .aks{font-size:22px;color:var(--ink);letter-spacing:0}
+h1{font:400 clamp(48px,9vw,92px)/1 var(--serif);margin:14px 0 0;letter-spacing:-.01em}
+h1 .aks{display:block;font-size:.5em;color:var(--aksen);margin-top:14px;letter-spacing:0}
+.lead{max-width:46ch;margin:22px 0 0;font-size:17px;color:var(--soft)}
+main{flex:1;margin-top:clamp(-56px,-6vw,-40px)}
+.daftar{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+a.kartu{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 30px 60px -30px #24372d40,0 2px 6px -2px #24372d14;transition:border-color .2s,transform .2s}
+a.kartu:hover{border-color:var(--aksen);transform:translateY(-2px)}
+a.kartu:focus-visible{outline:2px solid var(--aksen);outline-offset:3px}
+.kartu .aks{font-size:40px;line-height:1.4;color:var(--aksen)}
+.kartu h2{font:500 30px/1.15 var(--serif);margin:6px 0 0}
+.kartu p{margin:10px 0 0;color:var(--soft);font-size:15px}
+.kartu .lanjut{display:inline-block;margin-top:18px;font-weight:600;font-size:14px;color:var(--aksen)}
+footer{padding:48px 0 36px;color:var(--soft);font-size:13px}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){a.kartu{transition:none}a.kartu:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="salam"><span class="aks" lang="su-Sund">ᮞᮙ᮫ᮕᮥᮛᮞᮥᮔ᮪</span> Sampurasun</p>
+  <h1>Aksara<span class="aks" lang="su-Sund" aria-hidden="true">ᮃᮊ᮫ᮞᮛ</span></h1>
+  <p class="lead">Alat alih aksara, font, dan keyboard untuk menulis aksara Nusantara.</p>
+</div></header>
+<main><div class="wrap">
+  <div class="daftar">
+    <a class="kartu" href="/sunda/">
+      <span class="aks" lang="su-Sund" aria-hidden="true">ᮞᮥᮔ᮫ᮓ</span>
+      <h2>Aksara Sunda</h2>
+      <p>Alih aksara Latin ke aksara Sunda dan sebaliknya, pembuat gambar untuk media sosial, font Sunda Pasangan, dan keyboard Keyman.</p>
+      <span class="lanjut">Buka alih aksara Sunda →</span>
+    </a>
+  </div>
+</div></main>
+<footer><div class="wrap">© 2026 Mahesa Muhammad Elba · <a href="https://github.com/mahessassin">GitHub</a></div></footer>
+</body>
+</html>
