@@ -5,25 +5,30 @@
 <!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aksara · alih aksara Nusantara</title>
-<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, dan Rejang.">
+<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, dan Lontara.">
 <meta name="author" content="Mahesa Muhammad Elba">
+<meta name="theme-color" content="#efeae1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1814" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://aksara.terus.in/">
-<link rel="icon" type="image/png" sizes="32x32" href="/sunda/ikon/favicon-32.png">
-<link rel="apple-touch-icon" href="/sunda/ikon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/ikon/favicon-32.png">
+<link rel="apple-touch-icon" href="/ikon/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aksara · alih aksara Nusantara">
-<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, dan Rejang.">
+<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, dan Lontara.">
 <meta property="og:url" content="https://aksara.terus.in/">
-<meta property="og:image" content="https://aksara.terus.in/sunda/og.png">
+<meta property="og:image" content="https://aksara.terus.in/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:'Sunda Pasangan';src:url('/sunda/fonts/SundaPasanganVariable.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B80-1BBF,U+1CC0-1CC7}
 :root{color-scheme:light dark;
- --hero:light-dark(#e3eade,#141e18);--aksen:light-dark(#4d7c5f,#a3cdb0);--aksen-ink:light-dark(#ffffff,#10201a);
- --bg:light-dark(#f6f4ee,#0f1712);--card:light-dark(#fdfcf8,#17221c);--ink:light-dark(#24372d,#e6ede6);
- --soft:light-dark(#6c7a70,#a3b3a7);--line:light-dark(#dfe4d6,#2a3a30);--hover:light-dark(#eef3ea,#1e2c24);
+ --hero:light-dark(#efeae1,#1b1814);--aksen:light-dark(#5b4a36,#d9c6a8);--aksen-ink:light-dark(#ffffff,#1b1814);
+ --bg:light-dark(#f7f5f0,#12110e);--card:light-dark(#fdfcf9,#1c1a16);--ink:light-dark(#2a2620,#ece7df);
+ --soft:light-dark(#736c62,#b0a89c);--line:light-dark(#e5dfd4,#353029);--hover:light-dark(#f1ece3,#25221d);
  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
@@ -38,57 +43,97 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .aks[lang="bbc-Batk"]{font-family:'Aksara Batak','Noto Sans Batak',sans-serif}
 @font-face{font-family:'Aksara Rejang';src:url('/rejang/fonts/NotoSansRejang-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A930-A95F}
 .aks[lang="rej-Rjng"]{font-family:'Aksara Rejang','Noto Sans Rejang',sans-serif}
-a.kartu.jawa{--aksen:light-dark(#8b5a2b,#e0b787)}
-a.kartu.kawi{--aksen:light-dark(#a24e2a,#eaa27c)}
-a.kartu.bali{--aksen:light-dark(#3d4e8e,#aab6ec)}
-a.kartu.batak{--aksen:light-dark(#a3242c,#f0959a)}
-a.kartu.rejang{--aksen:light-dark(#1d6a72,#8fd0d6)}
+@font-face{font-family:'Aksara Lontara';src:url('/lontara/fonts/NotoSansBuginese-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1A00-1A1F}
+.aks[lang="bug-Bugi"]{font-family:'Aksara Lontara','Noto Sans Buginese',sans-serif}
+/* Warna aksen tiap aksara, sama dengan situsnya masing-masing */
+.sunda{--aksen:light-dark(#4d7c5f,#a3cdb0)}
+.jawa{--aksen:light-dark(#8b5a2b,#e0b787)}
+.kawi{--aksen:light-dark(#a24e2a,#eaa27c)}
+.bali{--aksen:light-dark(#3d4e8e,#aab6ec)}
+.batak{--aksen:light-dark(#a3242c,#f0959a)}
+.rejang{--aksen:light-dark(#1d6a72,#8fd0d6)}
+.lontara{--aksen:light-dark(#7a2e5e,#e3a3cc)}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
-.salam{margin:0;color:var(--soft);font-size:14px;letter-spacing:.02em;display:flex;align-items:baseline;gap:12px}
-.salam .aks{font-size:22px;color:var(--ink);letter-spacing:0}
-h1{font:400 clamp(48px,9vw,92px)/1 var(--serif);margin:14px 0 0;letter-spacing:-.01em}
-h1 .aks{display:block;font-size:.5em;color:var(--aksen);margin-top:14px;letter-spacing:0}
-.lead{max-width:46ch;margin:22px 0 0;font-size:17px;color:var(--soft)}
+.kepala{display:grid;gap:clamp(28px,5vw,48px);align-items:center}
+@media (min-width:800px){.kepala{grid-template-columns:1.15fr 1fr}}
+.salam{margin:0;color:var(--soft);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+h1{font:400 clamp(48px,8vw,84px)/1 var(--serif);margin:14px 0 0;letter-spacing:-.01em}
+h1 i{display:block;font-style:italic;color:var(--aksen)}
+.lead{max-width:42ch;margin:22px 0 0;font-size:17px;color:var(--soft)}
+/* Aksara bergiliran: nama tiap aksara dalam tulisannya sendiri */
+.putar{display:flex;flex-direction:column;gap:18px}
+.daftar-putar{display:grid}
+.butir{grid-area:1/1;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--aksen);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .6s,transform .6s,visibility .6s}
+.butir.aktif{opacity:1;visibility:visible;transform:none}
+.butir .aks{font-size:clamp(36px,5.2vw,56px);line-height:1.5;white-space:nowrap}
+.butir small{font:600 14px var(--sans);color:var(--soft)}
+.butir:hover small,.butir:focus-visible small{color:var(--aksen)}
+.butir:focus-visible{outline:2px solid var(--aksen);outline-offset:6px;border-radius:8px}
+.titik{display:flex;gap:6px;margin-left:-11px}
+.titik button{width:30px;height:30px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.titik button::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--aksen);opacity:.3;transition:opacity .3s,transform .3s}
+.titik button[aria-pressed=true]::before{opacity:1;transform:scale(1.25)}
+.titik button:focus-visible{outline:2px solid var(--aksen);outline-offset:-4px;border-radius:50%}
 main{flex:1;margin-top:clamp(-56px,-6vw,-40px)}
 .daftar{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-a.kartu{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 30px 60px -30px #24372d40,0 2px 6px -2px #24372d14;transition:border-color .2s,transform .2s}
+a.kartu{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 30px 60px -30px #2a241c40,0 2px 6px -2px #2a241c14;transition:border-color .2s,transform .2s}
 a.kartu:hover{border-color:var(--aksen);transform:translateY(-2px)}
 a.kartu:focus-visible{outline:2px solid var(--aksen);outline-offset:3px}
-.kartu .aks{display:block;font-size:40px;line-height:1.4;min-height:64px;color:var(--aksen)}
-.kartu .aks[lang="kaw-Kawi"],.kartu .aks[lang="jv-Java"],.kartu .aks[lang="ban-Bali"],.kartu .aks[lang="bbc-Batk"]{line-height:1.6}
+.kartu .aks{display:flex;align-items:center;height:64px;font-size:40px;line-height:1;color:var(--aksen)}
 .kartu h2{font:500 30px/1.15 var(--serif);margin:6px 0 0}
 .kartu p{margin:10px 0 0;color:var(--soft);font-size:15px}
 .kartu .lanjut{display:inline-block;margin-top:18px;font-weight:600;font-size:14px;color:var(--aksen)}
-footer{padding:48px 0 36px;color:var(--soft);font-size:13px}
+footer{padding:48px 0 96px;color:var(--soft);font-size:13px}
 footer a{color:inherit}
-@media (prefers-reduced-motion:reduce){a.kartu{transition:none}a.kartu:hover{transform:none}}
+/* Tombol traktir melayang, sama dengan halaman alih aksara */
+a.traktir{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:10;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgb(0 0 0/.12);font:600 14px var(--sans);text-decoration:none;transition:border-color .2s,color .2s}
+a.traktir:hover{border-color:var(--aksen);color:var(--aksen)}
+a.traktir:focus-visible{outline:2px solid var(--aksen);outline-offset:3px}
+a.traktir svg{flex:none;color:var(--aksen)}
+@media (max-width:640px){a.traktir{width:52px;height:52px;padding:0;justify-content:center}a.traktir svg{width:22px;height:22px}a.traktir span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){a.kartu,a.traktir,.butir,.titik button::before{transition:none}a.kartu:hover{transform:none}.butir{transform:none}}
+@media print{a.traktir{display:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <p class="salam"><span class="aks" lang="su-Sund">ᮞᮙ᮫ᮕᮥᮛᮞᮥᮔ᮪</span> Sampurasun</p>
-  <h1>Aksara<span class="aks" lang="su-Sund" aria-hidden="true">ᮃᮊ᮫ᮞᮛ</span></h1>
-  <p class="lead">Alat alih aksara, font, dan keyboard untuk menulis aksara Nusantara.</p>
+<header><div class="wrap kepala">
+  <div>
+    <p class="salam">aksara.terus.in</p>
+    <h1>Aksara <i>Nusantara</i></h1>
+    <p class="lead">Alih aksara Latin ke tujuh aksara Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
+  </div>
+  <div class="putar" role="region" aria-label="Nama tiap aksara dalam tulisannya sendiri">
+    <div class="daftar-putar">
+      <a class="butir sunda aktif" href="/sunda/"><span class="aks" lang="su-Sund">ᮃᮊ᮫ᮞᮛ ᮞᮥᮔ᮫ᮓ</span><small>Aksara Sunda →</small></a>
+      <a class="butir jawa" href="/jawa/"><span class="aks" lang="jv-Java">ꦲꦏ꧀ꦱꦫ ꦗꦮ</span><small>Aksara Jawa →</small></a>
+      <a class="butir kawi" href="/kawi/"><span class="aks" lang="kaw-Kawi">𑼄𑼒𑽂𑼱𑼬 𑼒𑼮𑼶</span><small>Aksara Kawi →</small></a>
+      <a class="butir bali" href="/bali/"><span class="aks" lang="ban-Bali">ᬳᬓ᭄ᬲᬭ ᬩᬮᬶ</span><small>Aksara Bali →</small></a>
+      <a class="butir batak" href="/batak/"><span class="aks" lang="bbc-Batk">ᯘᯮᯒᯖ᯲ ᯅᯖᯂ᯲</span><small>Surat Batak →</small></a>
+      <a class="butir rejang" href="/rejang/"><span class="aks" lang="rej-Rjng">ꥆꤰ꥓ꤼꤽ ꤽꤺꥏ</span><small>Aksara Rejang →</small></a>
+      <a class="butir lontara" href="/lontara/"><span class="aks" lang="bug-Bugi">ᨕᨔᨑ ᨒᨚᨈᨑ</span><small>Aksara Lontara →</small></a>
+    </div>
+    <div class="titik" role="group" aria-label="Pilih aksara"><button type="button" class="sunda" aria-label="Tampilkan Aksara Sunda" aria-pressed="true"></button><button type="button" class="jawa" aria-label="Tampilkan Aksara Jawa" aria-pressed="false"></button><button type="button" class="kawi" aria-label="Tampilkan Aksara Kawi" aria-pressed="false"></button><button type="button" class="bali" aria-label="Tampilkan Aksara Bali" aria-pressed="false"></button><button type="button" class="batak" aria-label="Tampilkan Surat Batak" aria-pressed="false"></button><button type="button" class="rejang" aria-label="Tampilkan Aksara Rejang" aria-pressed="false"></button><button type="button" class="lontara" aria-label="Tampilkan Aksara Lontara" aria-pressed="false"></button></div>
+  </div>
 </div></header>
 <main><div class="wrap">
   <div class="daftar">
-    <a class="kartu" href="/sunda/">
+    <a class="kartu sunda" href="/sunda/">
       <span class="aks" lang="su-Sund" aria-hidden="true">ᮞᮥᮔ᮫ᮓ</span>
       <h2>Aksara Sunda</h2>
-      <p>Alih aksara Latin ke aksara Sunda dan sebaliknya, pembuat gambar untuk media sosial, font Sunda Pasangan, dan keyboard Keyman.</p>
+      <p>Alih aksara Latin ke aksara Sunda dan sebaliknya, pembuat gambar untuk media sosial, dokumen, font Sunda Pasangan, dan keyboard Keyman.</p>
       <span class="lanjut">Buka alih aksara Sunda →</span>
     </a>
     <a class="kartu jawa" href="/jawa/">
       <span class="aks" lang="jv-Java" aria-hidden="true">ꦗꦮ</span>
       <h2>Aksara Jawa</h2>
-      <p>Alih aksara Latin ke aksara Jawa (hanacaraka) dan sebaliknya, lengkap dengan pasangan, murda, dan swara, plus pembuat gambar untuk media sosial.</p>
+      <p>Alih aksara Latin ke aksara Jawa (hanacaraka) dan sebaliknya, lengkap dengan pasangan, murda, dan swara, plus pembuat gambar dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Jawa →</span>
     </a>
     <a class="kartu kawi" href="/kawi/">
       <span class="aks" lang="kaw-Kawi" aria-hidden="true">𑼒𑼮𑼶</span>
       <h2>Aksara Kawi</h2>
-      <p>Aksara prasasti dan lontar Jawa Kuno. Alih aksara dengan ejaan ilmiah, kutipan kakawin, dan pembuat gambar.</p>
+      <p>Aksara prasasti dan lontar Jawa Kuno. Alih aksara dengan ejaan ilmiah, kutipan kakawin, pembuat gambar, dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Kawi →</span>
     </a>
     <a class="kartu bali" href="/bali/">
@@ -109,8 +154,30 @@ footer a{color:inherit}
       <p>Alih aksara Latin ke aksara Rejang (Ka Ga Nga) dan sebaliknya, lengkap dengan tanda vokal, tanda akhir, virama, huruf ngimbang, semboyan, pembuat gambar, dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Rejang →</span>
     </a>
+    <a class="kartu lontara" href="/lontara/">
+      <span class="aks" lang="bug-Bugi" aria-hidden="true">ᨒᨚᨈᨑ</span>
+      <h2>Aksara Lontara</h2>
+      <p>Alih aksara Latin ke aksara Lontara dan sebaliknya untuk bahasa Bugis dan Makassar, lengkap dengan huruf ngka, mpa, nra, nca, pappaseng, pembuat gambar, dan dokumen.</p>
+      <span class="lanjut">Buka alih aksara Lontara →</span>
+    </a>
   </div>
 </div></main>
 <footer><div class="wrap">© 2026 Mahesa Muhammad Elba · <a href="https://github.com/mahessassin">GitHub</a></div></footer>
+<script>
+{
+  // Nama aksara bergiliran setiap beberapa detik; berhenti saat disorot atau difokus, dan tidak berjalan sendiri bila pengunjung mematikan animasi
+  const butir = [...document.querySelectorAll('.butir')], titik = [...document.querySelectorAll('.titik button')];
+  let kini = 0, jeda = false;
+  const tampil = n => { kini = n; butir.forEach((b, k) => b.classList.toggle('aktif', k === n)); titik.forEach((t, k) => t.setAttribute('aria-pressed', k === n)); };
+  titik.forEach((t, k) => t.addEventListener('click', () => tampil(k)));
+  const putar = document.querySelector('.putar');
+  ['mouseenter', 'focusin'].forEach(e => putar.addEventListener(e, () => { jeda = true; }));
+  ['mouseleave', 'focusout'].forEach(e => putar.addEventListener(e, () => { jeda = false; }));
+  tampil(Math.floor(Math.random() * butir.length));
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+    setInterval(() => { if (!jeda && !document.hidden) tampil((kini + 1) % butir.length); }, 2800);
+}
+</script>
+<a class="traktir" href="https://saweria.co/terusin" target="_blank" rel="noopener" aria-label="Traktir kopi untuk pembuatnya di Saweria (tab baru)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg><span>Traktir kopi</span></a>
 </body>
 </html>
