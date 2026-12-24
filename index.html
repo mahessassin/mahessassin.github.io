@@ -5,14 +5,14 @@
 <!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aksara · alih aksara Nusantara</title>
-<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, dan Batak.">
+<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, dan Rejang.">
 <meta name="author" content="Mahesa Muhammad Elba">
 <link rel="canonical" href="https://aksara.terus.in/">
 <link rel="icon" type="image/png" sizes="32x32" href="/sunda/ikon/favicon-32.png">
 <link rel="apple-touch-icon" href="/sunda/ikon/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aksara · alih aksara Nusantara">
-<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, dan Batak.">
+<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, dan Rejang.">
 <meta property="og:url" content="https://aksara.terus.in/">
 <meta property="og:image" content="https://aksara.terus.in/sunda/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,10 +36,13 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .aks[lang="ban-Bali"]{font-family:'Aksara Bali','Noto Sans Balinese',sans-serif}
 @font-face{font-family:'Aksara Batak';src:url('/batak/fonts/NotoSansBatak-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1BC0-1BFF}
 .aks[lang="bbc-Batk"]{font-family:'Aksara Batak','Noto Sans Batak',sans-serif}
+@font-face{font-family:'Aksara Rejang';src:url('/rejang/fonts/NotoSansRejang-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A930-A95F}
+.aks[lang="rej-Rjng"]{font-family:'Aksara Rejang','Noto Sans Rejang',sans-serif}
 a.kartu.jawa{--aksen:light-dark(#8b5a2b,#e0b787)}
 a.kartu.kawi{--aksen:light-dark(#a24e2a,#eaa27c)}
 a.kartu.bali{--aksen:light-dark(#3d4e8e,#aab6ec)}
 a.kartu.batak{--aksen:light-dark(#a3242c,#f0959a)}
+a.kartu.rejang{--aksen:light-dark(#1d6a72,#8fd0d6)}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
 .salam{margin:0;color:var(--soft);font-size:14px;letter-spacing:.02em;display:flex;align-items:baseline;gap:12px}
@@ -99,6 +102,12 @@ footer a{color:inherit}
       <h2>Surat Batak</h2>
       <p>Alih aksara Latin ke surat Batak dan sebaliknya untuk Toba, Karo, Simalungun, Angkola-Mandailing, dan Pakpak, lengkap dengan umpasa, pembuat gambar, dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Batak →</span>
+    </a>
+    <a class="kartu rejang" href="/rejang/">
+      <span class="aks" lang="rej-Rjng" aria-hidden="true">ꤰꤱꤲ</span>
+      <h2>Aksara Rejang</h2>
+      <p>Alih aksara Latin ke aksara Rejang (Ka Ga Nga) dan sebaliknya, lengkap dengan tanda vokal, tanda akhir, virama, huruf ngimbang, semboyan, pembuat gambar, dan dokumen.</p>
+      <span class="lanjut">Buka alih aksara Rejang →</span>
     </a>
   </div>
 </div></main>
