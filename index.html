@@ -5,14 +5,14 @@
 <!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aksara · alih aksara Nusantara</title>
-<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, dan Kawi.">
+<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, dan Bali.">
 <meta name="author" content="Mahesa Muhammad Elba">
 <link rel="canonical" href="https://aksara.terus.in/">
 <link rel="icon" type="image/png" sizes="32x32" href="/sunda/ikon/favicon-32.png">
 <link rel="apple-touch-icon" href="/sunda/ikon/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aksara · alih aksara Nusantara">
-<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, dan Kawi.">
+<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, dan Bali.">
 <meta property="og:url" content="https://aksara.terus.in/">
 <meta property="og:image" content="https://aksara.terus.in/sunda/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,8 +32,11 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 @font-face{font-family:'Aksara Kawi';src:url('/kawi/fonts/NotoSansKawi-VF.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11F00-11F5F}
 .aks[lang="jv-Java"]{font-family:'Aksara Jawa','Noto Sans Javanese',sans-serif}
 .aks[lang="kaw-Kawi"]{font-family:'Aksara Kawi','Noto Sans Kawi',sans-serif}
+@font-face{font-family:'Aksara Bali';src:url('/bali/fonts/NotoSansBalinese-VF.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B00-1B7F}
+.aks[lang="ban-Bali"]{font-family:'Aksara Bali','Noto Sans Balinese',sans-serif}
 a.kartu.jawa{--aksen:light-dark(#8b5a2b,#e0b787)}
 a.kartu.kawi{--aksen:light-dark(#a24e2a,#eaa27c)}
+a.kartu.bali{--aksen:light-dark(#3d4e8e,#aab6ec)}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
 .salam{margin:0;color:var(--soft);font-size:14px;letter-spacing:.02em;display:flex;align-items:baseline;gap:12px}
@@ -47,7 +50,7 @@ a.kartu{display:block;text-decoration:none;color:inherit;background:var(--card);
 a.kartu:hover{border-color:var(--aksen);transform:translateY(-2px)}
 a.kartu:focus-visible{outline:2px solid var(--aksen);outline-offset:3px}
 .kartu .aks{display:block;font-size:40px;line-height:1.4;min-height:64px;color:var(--aksen)}
-.kartu .aks[lang="kaw-Kawi"],.kartu .aks[lang="jv-Java"]{line-height:1.6}
+.kartu .aks[lang="kaw-Kawi"],.kartu .aks[lang="jv-Java"],.kartu .aks[lang="ban-Bali"]{line-height:1.6}
 .kartu h2{font:500 30px/1.15 var(--serif);margin:6px 0 0}
 .kartu p{margin:10px 0 0;color:var(--soft);font-size:15px}
 .kartu .lanjut{display:inline-block;margin-top:18px;font-weight:600;font-size:14px;color:var(--aksen)}
@@ -81,6 +84,12 @@ footer a{color:inherit}
       <h2>Aksara Kawi</h2>
       <p>Aksara prasasti dan lontar Jawa Kuno. Alih aksara dengan ejaan ilmiah, kutipan kakawin, dan pembuat gambar.</p>
       <span class="lanjut">Buka alih aksara Kawi →</span>
+    </a>
+    <a class="kartu bali" href="/bali/">
+      <span class="aks" lang="ban-Bali" aria-hidden="true">ᬩᬮᬶ</span>
+      <h2>Aksara Bali</h2>
+      <p>Alih aksara Latin ke aksara Bali dan sebaliknya, lengkap dengan gantungan dan huruf Kawi, ungkapan Bali, pembuat gambar, dan dokumen.</p>
+      <span class="lanjut">Buka alih aksara Bali →</span>
     </a>
   </div>
 </div></main>
