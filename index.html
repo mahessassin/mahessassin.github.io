@@ -5,7 +5,7 @@
 <!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aksara · alih aksara Nusantara</title>
-<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, dan Jawi.">
+<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, Jawi, dan Minangkabau.">
 <meta name="author" content="Mahesa Muhammad Elba">
 <meta name="theme-color" content="#efeae1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1814" media="(prefers-color-scheme: dark)">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/ikon/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aksara · alih aksara Nusantara">
-<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, dan Jawi.">
+<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, Jawi, dan Minangkabau.">
 <meta property="og:url" content="https://aksara.terus.in/">
 <meta property="og:image" content="https://aksara.terus.in/og.png">
 <meta property="og:image:width" content="1200">
@@ -47,7 +47,9 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .aks[lang="bug-Bugi"]{font-family:'Aksara Lontara','Noto Sans Buginese',sans-serif}
 @font-face{font-family:'Aksara Burung';src:url('/burung/fonts/NotoSerifMakasar-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11EE0-11EFF}
 .aks[lang="mak-Maka"]{font-family:'Aksara Burung','Noto Serif Makasar',serif}
+@font-face{font-family:'Aksara Minang';src:url('/minang/fonts/TamboAlam-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+E000-E01F}
 @font-face{font-family:'Aksara Jawi';src:url('/jawi/fonts/NotoNaskhArabic-VF.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C-200F,U+25CC,U+0600-06FF,U+0750-077F,U+FD3E-FD3F}
+.aks[lang="min"]{font-family:'Aksara Minang',sans-serif}
 .aks[lang="ms-Arab"]{font-family:'Aksara Jawi','Noto Naskh Arabic',serif;direction:rtl;unicode-bidi:isolate;text-align:left}
 /* Warna aksen tiap aksara, sama dengan situsnya masing-masing */
 .sunda{--aksen:light-dark(#4d7c5f,#a3cdb0)}
@@ -59,6 +61,7 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .lontara{--aksen:light-dark(#7a2e5e,#e3a3cc)}
 .burung{--aksen:light-dark(#8a6410,#e6c46a)}
 .jawi{--aksen:light-dark(#5b6b1e,#c5d17c)}
+.minang{--aksen:light-dark(#a3241c,#f08a6a)}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
 .kepala{display:grid;gap:clamp(28px,5vw,48px);align-items:center}
@@ -107,7 +110,7 @@ a.traktir svg{flex:none;color:var(--aksen)}
   <div>
     <p class="salam">aksara.terus.in</p>
     <h1>Aksara <i>Nusantara</i></h1>
-    <p class="lead">Alih aksara Latin ke sembilan aksara Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
+    <p class="lead">Alih aksara Latin ke sepuluh aksara Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
   </div>
   <div class="putar" role="region" aria-label="Nama tiap aksara dalam tulisannya sendiri">
     <div class="daftar-putar">
@@ -120,8 +123,9 @@ a.traktir svg{flex:none;color:var(--aksen)}
       <a class="butir lontara" href="/lontara/"><span class="aks" lang="bug-Bugi">ᨕᨔᨑ ᨒᨚᨈᨑ</span><small>Aksara Lontara →</small></a>
       <a class="butir burung" href="/burung/"><span class="aks" lang="mak-Maka">𑻪𑻢-𑻪𑻢</span><small>Aksara Burung →</small></a>
       <a class="butir jawi" href="/jawi/"><span class="aks" lang="ms-Arab">جاوي</span><small>Huruf Jawi →</small></a>
+      <a class="butir minang" href="/minang/"><span class="aks" lang="min"></span><small>Aksara Minangkabau →</small></a>
     </div>
-    <div class="titik" role="group" aria-label="Pilih aksara"><button type="button" class="sunda" aria-label="Tampilkan Aksara Sunda" aria-pressed="true"></button><button type="button" class="jawa" aria-label="Tampilkan Aksara Jawa" aria-pressed="false"></button><button type="button" class="kawi" aria-label="Tampilkan Aksara Kawi" aria-pressed="false"></button><button type="button" class="bali" aria-label="Tampilkan Aksara Bali" aria-pressed="false"></button><button type="button" class="batak" aria-label="Tampilkan Surat Batak" aria-pressed="false"></button><button type="button" class="rejang" aria-label="Tampilkan Aksara Rejang" aria-pressed="false"></button><button type="button" class="lontara" aria-label="Tampilkan Aksara Lontara" aria-pressed="false"></button><button type="button" class="burung" aria-label="Tampilkan Aksara Burung" aria-pressed="false"></button><button type="button" class="jawi" aria-label="Tampilkan huruf Jawi" aria-pressed="false"></button></div>
+    <div class="titik" role="group" aria-label="Pilih aksara"><button type="button" class="sunda" aria-label="Tampilkan Aksara Sunda" aria-pressed="true"></button><button type="button" class="jawa" aria-label="Tampilkan Aksara Jawa" aria-pressed="false"></button><button type="button" class="kawi" aria-label="Tampilkan Aksara Kawi" aria-pressed="false"></button><button type="button" class="bali" aria-label="Tampilkan Aksara Bali" aria-pressed="false"></button><button type="button" class="batak" aria-label="Tampilkan Surat Batak" aria-pressed="false"></button><button type="button" class="rejang" aria-label="Tampilkan Aksara Rejang" aria-pressed="false"></button><button type="button" class="lontara" aria-label="Tampilkan Aksara Lontara" aria-pressed="false"></button><button type="button" class="burung" aria-label="Tampilkan Aksara Burung" aria-pressed="false"></button><button type="button" class="jawi" aria-label="Tampilkan huruf Jawi" aria-pressed="false"></button><button type="button" class="minang" aria-label="Tampilkan Aksara Minangkabau" aria-pressed="false"></button></div>
   </div>
 </div></header>
 <main><div class="wrap">
@@ -179,6 +183,12 @@ a.traktir svg{flex:none;color:var(--aksen)}
       <h2>Huruf Jawi</h2>
       <p>Alih aksara Latin ke huruf Jawi (Arab-Melayu) untuk bahasa Melayu dan Indonesia, ditulis dari kanan ke kiri dengan ejaan baku, lengkap dengan peribahasa Melayu, Gurindam Dua Belas, pembuat gambar, dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Jawi →</span>
+    </a>
+    <a class="kartu minang" href="/minang/">
+      <span class="aks" lang="min" aria-hidden="true"></span>
+      <h2>Aksara Minangkabau</h2>
+      <p>Alih aksara Latin ke aksara Minangkabau versi tabel Tambo Alam. Aksara ini belum ada di Unicode dan belum lengkap: ca, ja, nya, dan ya ditulis Latin dalam kotak. Lengkap dengan pepatah Minang, pembuat gambar, dan dokumen.</p>
+      <span class="lanjut">Buka alih aksara Minangkabau →</span>
     </a>
   </div>
 </div></main>
