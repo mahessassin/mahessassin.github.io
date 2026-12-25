@@ -5,7 +5,7 @@
 <!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aksara · alih aksara Nusantara</title>
-<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, dan Lontara.">
+<meta name="description" content="Alat alih aksara dan font aksara Nusantara karya Mahesa Muhammad Elba. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, dan Burung.">
 <meta name="author" content="Mahesa Muhammad Elba">
 <meta name="theme-color" content="#efeae1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1814" media="(prefers-color-scheme: dark)">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="/ikon/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aksara · alih aksara Nusantara">
-<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, dan Lontara.">
+<meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, dan Burung.">
 <meta property="og:url" content="https://aksara.terus.in/">
 <meta property="og:image" content="https://aksara.terus.in/og.png">
 <meta property="og:image:width" content="1200">
@@ -45,6 +45,8 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .aks[lang="rej-Rjng"]{font-family:'Aksara Rejang','Noto Sans Rejang',sans-serif}
 @font-face{font-family:'Aksara Lontara';src:url('/lontara/fonts/NotoSansBuginese-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1A00-1A1F}
 .aks[lang="bug-Bugi"]{font-family:'Aksara Lontara','Noto Sans Buginese',sans-serif}
+@font-face{font-family:'Aksara Burung';src:url('/burung/fonts/NotoSerifMakasar-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11EE0-11EFF}
+.aks[lang="mak-Maka"]{font-family:'Aksara Burung','Noto Serif Makasar',serif}
 /* Warna aksen tiap aksara, sama dengan situsnya masing-masing */
 .sunda{--aksen:light-dark(#4d7c5f,#a3cdb0)}
 .jawa{--aksen:light-dark(#8b5a2b,#e0b787)}
@@ -53,6 +55,7 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .batak{--aksen:light-dark(#a3242c,#f0959a)}
 .rejang{--aksen:light-dark(#1d6a72,#8fd0d6)}
 .lontara{--aksen:light-dark(#7a2e5e,#e3a3cc)}
+.burung{--aksen:light-dark(#8a6410,#e6c46a)}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
 .kepala{display:grid;gap:clamp(28px,5vw,48px);align-items:center}
@@ -112,8 +115,9 @@ a.traktir svg{flex:none;color:var(--aksen)}
       <a class="butir batak" href="/batak/"><span class="aks" lang="bbc-Batk">ᯘᯮᯒᯖ᯲ ᯅᯖᯂ᯲</span><small>Surat Batak →</small></a>
       <a class="butir rejang" href="/rejang/"><span class="aks" lang="rej-Rjng">ꥆꤰ꥓ꤼꤽ ꤽꤺꥏ</span><small>Aksara Rejang →</small></a>
       <a class="butir lontara" href="/lontara/"><span class="aks" lang="bug-Bugi">ᨕᨔᨑ ᨒᨚᨈᨑ</span><small>Aksara Lontara →</small></a>
+      <a class="butir burung" href="/burung/"><span class="aks" lang="mak-Maka">𑻪𑻢-𑻪𑻢</span><small>Aksara Burung →</small></a>
     </div>
-    <div class="titik" role="group" aria-label="Pilih aksara"><button type="button" class="sunda" aria-label="Tampilkan Aksara Sunda" aria-pressed="true"></button><button type="button" class="jawa" aria-label="Tampilkan Aksara Jawa" aria-pressed="false"></button><button type="button" class="kawi" aria-label="Tampilkan Aksara Kawi" aria-pressed="false"></button><button type="button" class="bali" aria-label="Tampilkan Aksara Bali" aria-pressed="false"></button><button type="button" class="batak" aria-label="Tampilkan Surat Batak" aria-pressed="false"></button><button type="button" class="rejang" aria-label="Tampilkan Aksara Rejang" aria-pressed="false"></button><button type="button" class="lontara" aria-label="Tampilkan Aksara Lontara" aria-pressed="false"></button></div>
+    <div class="titik" role="group" aria-label="Pilih aksara"><button type="button" class="sunda" aria-label="Tampilkan Aksara Sunda" aria-pressed="true"></button><button type="button" class="jawa" aria-label="Tampilkan Aksara Jawa" aria-pressed="false"></button><button type="button" class="kawi" aria-label="Tampilkan Aksara Kawi" aria-pressed="false"></button><button type="button" class="bali" aria-label="Tampilkan Aksara Bali" aria-pressed="false"></button><button type="button" class="batak" aria-label="Tampilkan Surat Batak" aria-pressed="false"></button><button type="button" class="rejang" aria-label="Tampilkan Aksara Rejang" aria-pressed="false"></button><button type="button" class="lontara" aria-label="Tampilkan Aksara Lontara" aria-pressed="false"></button><button type="button" class="burung" aria-label="Tampilkan Aksara Burung" aria-pressed="false"></button></div>
   </div>
 </div></header>
 <main><div class="wrap">
@@ -159,6 +163,12 @@ a.traktir svg{flex:none;color:var(--aksen)}
       <h2>Aksara Lontara</h2>
       <p>Alih aksara Latin ke aksara Lontara dan sebaliknya untuk bahasa Bugis dan Makassar, lengkap dengan huruf ngka, mpa, nra, nca, pappaseng, pembuat gambar, dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Lontara →</span>
+    </a>
+    <a class="kartu burung" href="/burung/">
+      <span class="aks" lang="mak-Maka" aria-hidden="true">𑻪𑻢-𑻪𑻢</span>
+      <h2>Aksara Burung</h2>
+      <p>Alih aksara Latin ke aksara Burung (jangang-jangang, aksara Makassar lama) dan sebaliknya, lengkap dengan tanda vokal, tanda angka, ungkapan Makassar, pembuat gambar, dan dokumen.</p>
+      <span class="lanjut">Buka alih aksara Burung →</span>
     </a>
   </div>
 </div></main>
