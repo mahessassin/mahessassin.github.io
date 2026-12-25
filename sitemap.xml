@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aksara.terus.in/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://aksara.terus.in/bali/</loc>
@@ -366,6 +366,22 @@
   </url>
   <url>
     <loc>https://aksara.terus.in/minang/dokumen/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aksara.terus.in/pallawa/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aksara.terus.in/pallawa/dokumen/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aksara.terus.in/incung/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aksara.terus.in/incung/dokumen/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
