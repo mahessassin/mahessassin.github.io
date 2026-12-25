@@ -450,17 +450,18 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
 .kepala{display:grid;gap:clamp(28px,5vw,48px);align-items:center}
-@media (min-width:800px){.kepala{grid-template-columns:1.15fr 1fr}}
+@media (min-width:800px){.kepala{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .salam{margin:0;color:var(--soft);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 h1{font:400 clamp(48px,8vw,84px)/1 var(--serif);margin:14px 0 0;letter-spacing:-.01em}
 h1 i{display:block;font-style:italic;color:var(--aksen)}
 .lead{max-width:42ch;margin:22px 0 0;font-size:17px;color:var(--soft)}
 /* Aksara bergiliran: nama tiap aksara dalam tulisannya sendiri */
-.putar{display:flex;flex-direction:column;gap:18px}
+.putar{display:flex;flex-direction:column;gap:18px;min-width:0;container-type:inline-size}
 .daftar-putar{display:grid}
 .butir{grid-area:1/1;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--aksen);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .6s,transform .6s,visibility .6s}
 .butir.aktif{opacity:1;visibility:visible;transform:none}
-.butir .aks{font-size:clamp(36px,5.2vw,56px);line-height:1.5;white-space:nowrap}
+.butir .aks{font-size:min(46px,13.5cqi);line-height:1.5;white-space:nowrap}
+.butir.batak .aks,.butir.kanayatn .aks{font-size:min(40px,12.5cqi)}
 .butir small{font:600 14px var(--sans);color:var(--soft)}
 .butir:hover small,.butir:focus-visible small{color:var(--aksen)}
 .butir:focus-visible{outline:2px solid var(--aksen);outline-offset:6px;border-radius:8px}
