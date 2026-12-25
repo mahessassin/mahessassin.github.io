@@ -414,11 +414,13 @@ h1 i{display:block;font-style:italic;color:var(--aksen)}
 .butir small{font:600 14px var(--sans);color:var(--soft)}
 .butir:hover small,.butir:focus-visible small{color:var(--aksen)}
 .butir:focus-visible{outline:2px solid var(--aksen);outline-offset:6px;border-radius:8px}
-.titik{display:flex;gap:6px;margin-left:-11px}
+.titik{display:flex;flex-wrap:wrap;gap:6px;margin-left:-11px;max-width:calc(100% + 11px)}
 .titik button{width:30px;height:30px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .titik button::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--aksen);opacity:.3;transition:opacity .3s,transform .3s}
 .titik button[aria-pressed=true]::before{opacity:1;transform:scale(1.25)}
 .titik button:focus-visible{outline:2px solid var(--aksen);outline-offset:-4px;border-radius:50%}
+@media (max-width:520px){.titik{gap:0}.titik button{width:26px;height:30px}}
+@media (max-width:380px){.titik button{width:24px}}
 main{flex:1;margin-top:clamp(-56px,-6vw,-40px)}
 .daftar{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 a.kartu{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 30px 60px -30px #2a241c40,0 2px 6px -2px #2a241c14;transition:border-color .2s,transform .2s}
