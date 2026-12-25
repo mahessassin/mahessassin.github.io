@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Alih Aksara Nusantara",
+  "short_name": "Aksara Nusantara",
+  "description": "Alih aksara Latin ke lima belas aksara Nusantara, lengkap dengan pembuat gambar dan dokumen.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#efeae1",
+  "theme_color": "#efeae1",
+  "icons": [
+    { "src": "/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
