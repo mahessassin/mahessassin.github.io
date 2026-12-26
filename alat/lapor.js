@@ -29,7 +29,7 @@
 .ms-dlg h2{margin:0 0 10px;font:600 25px/1.2 var(--serif,Georgia,serif);color:var(--ink,CanvasText)}
 .ms-dlg p{margin:0 0 10px;color:var(--soft,GrayText)}
 .ms-dlg p a{color:var(--aksen,#8b5a2b);font-weight:600;white-space:nowrap}
-.ms-dlg .ms-tutup-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:none;color:var(--soft,GrayText);font-size:24px;line-height:1;cursor:pointer}
+.ms-dlg .ms-tutup-x,.ms-dlg button.ms-tutup-x{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:40px;height:40px;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:50%;background:none;color:var(--soft,GrayText);font-size:24px;line-height:1;cursor:pointer}
 .ms-dlg .ms-tutup-x:hover{background:var(--hover,#0001);color:var(--ink,CanvasText)}
 .ms-tombol{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .ms-tombol a,.ms-tombol button{flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;font:600 15px var(--sans,system-ui,sans-serif);cursor:pointer;text-decoration:none}
