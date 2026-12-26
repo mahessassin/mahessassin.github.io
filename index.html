@@ -19,7 +19,7 @@
 <meta property="og:title" content="Alih Aksara Nusantara">
 <meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, Jawi, Minangkabau, dan Pallawa.">
 <meta property="og:url" content="https://aksara.terus.in/">
-<meta property="og:image" content="https://aksara.terus.in/og.png?v=24">
+<meta property="og:image" content="https://aksara.terus.in/og.png?v=25">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Aksara Nusantara: nama dua puluh dua aksara ditulis dalam aksaranya masing-masing">
@@ -327,7 +327,7 @@
       "@type": "WebApplication",
       "name": "Alih aksara Bima",
       "url": "https://aksara.terus.in/bima/",
-      "description": "Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai buatan sendiri, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.",
+      "description": "Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai, turunan font Bima Baru karya Ridwan Maulana, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Web",
       "inLanguage": "id",
@@ -549,7 +549,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:'Sunda Pasangan';src:url('/sunda/fonts/SundaPasanganVariable.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B80-1BBF,U+1CC0-1CC7}
+@font-face{font-family:'Sunda Pasangan';src:url('/sunda/fonts/SundaPasanganVariable.woff2?v=fe846cd6') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B80-1BBF,U+1CC0-1CC7}
 :root{color-scheme:light dark;
  --hero:light-dark(#efeae1,#1b1814);--aksen:light-dark(#5b4a36,#d9c6a8);--aksen-ink:light-dark(#ffffff,#1b1814);
  --bg:light-dark(#f7f5f0,#12110e);--card:light-dark(#fdfcf9,#1c1a16);--ink:light-dark(#2a2620,#ece7df);
@@ -558,40 +558,40 @@
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
 .aks{font-family:'Sunda Pasangan','Noto Sans Sundanese',sans-serif}
-@font-face{font-family:'Aksara Jawa';src:url('/jawa/fonts/NotoSansJavanese-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A980-A9DF}
-@font-face{font-family:'Aksara Kawi';src:url('/kawi/fonts/NotoSansKawi-VF.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11F00-11F5F}
+@font-face{font-family:'Aksara Jawa';src:url('/jawa/fonts/NotoSansJavanese-Regular.woff2?v=613c4194') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A980-A9DF}
+@font-face{font-family:'Aksara Kawi';src:url('/kawi/fonts/NotoSansKawi-VF.woff2?v=91982e58') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11F00-11F5F}
 .aks[lang="jv-Java"]{font-family:'Aksara Jawa','Noto Sans Javanese',sans-serif}
 .aks[lang="kaw-Kawi"]{font-family:'Aksara Kawi','Noto Sans Kawi',sans-serif}
-@font-face{font-family:'Aksara Bali';src:url('/bali/fonts/NotoSansBalinese-VF.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B00-1B7F}
+@font-face{font-family:'Aksara Bali';src:url('/bali/fonts/NotoSansBalinese-VF.woff2?v=2ae102ef') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B00-1B7F}
 .aks[lang="ban-Bali"]{font-family:'Aksara Bali','Noto Sans Balinese',sans-serif}
-@font-face{font-family:'Aksara Batak';src:url('/batak/fonts/NotoSansBatak-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1BC0-1BFF}
+@font-face{font-family:'Aksara Batak';src:url('/batak/fonts/NotoSansBatak-Regular.woff2?v=04d9a1c6') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1BC0-1BFF}
 .aks[lang="bbc-Batk"]{font-family:'Aksara Batak','Noto Sans Batak',sans-serif}
-@font-face{font-family:'Aksara Rejang';src:url('/rejang/fonts/NotoSansRejang-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A930-A95F}
+@font-face{font-family:'Aksara Rejang';src:url('/rejang/fonts/NotoSansRejang-Regular.woff2?v=6f619d84') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A930-A95F}
 .aks[lang="rej-Rjng"]{font-family:'Aksara Rejang','Noto Sans Rejang',sans-serif}
-@font-face{font-family:'Aksara Lontara';src:url('/lontara/fonts/NotoSansBuginese-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1A00-1A1F}
+@font-face{font-family:'Aksara Lontara';src:url('/lontara/fonts/NotoSansBuginese-Regular.woff2?v=5d66b86c') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1A00-1A1F}
 .aks[lang="bug-Bugi"]{font-family:'Aksara Lontara','Noto Sans Buginese',sans-serif}
-@font-face{font-family:'Aksara Burung';src:url('/burung/fonts/NotoSerifMakasar-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11EE0-11EFF}
+@font-face{font-family:'Aksara Burung';src:url('/burung/fonts/NotoSerifMakasar-Regular.woff2?v=9a7c1b38') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11EE0-11EFF}
 .aks[lang="mak-Maka"]{font-family:'Aksara Burung','Noto Serif Makasar',serif}
-@font-face{font-family:'Aksara Minang';src:url('/minang/fonts/TamboAlam-Regular.woff2') format('woff2');font-display:swap;unicode-range:U+E000-E01F}
-@font-face{font-family:'Aksara Jawi';src:url('/jawi/fonts/NotoNaskhArabic-VF.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C-200F,U+25CC,U+0600-06FF,U+0750-077F,U+FD3E-FD3F}
+@font-face{font-family:'Aksara Minang';src:url('/minang/fonts/TamboAlam-Regular.woff2?v=e3d117be') format('woff2');font-display:swap;unicode-range:U+E000-E01F}
+@font-face{font-family:'Aksara Jawi';src:url('/jawi/fonts/NotoNaskhArabic-VF.woff2?v=9a49c972') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C-200F,U+25CC,U+0600-06FF,U+0750-077F,U+FD3E-FD3F}
 .aks[lang="min"]{font-family:'Aksara Minang',sans-serif}
-@font-face{font-family:'Aksara Incung';src:url('/incung/fonts/TanjungTanah-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+25CC,U+A930-A949,U+A94B,U+A94F,U+A952-A953}
+@font-face{font-family:'Aksara Incung';src:url('/incung/fonts/TanjungTanah-Regular.woff2?v=6359c03b') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+25CC,U+A930-A949,U+A94B,U+A94F,U+A952-A953}
 .aks[lang="kvr-Rjng"]{font-family:'Aksara Incung',sans-serif}
-@font-face{font-family:'Aksara Bima';src:url('/bima/fonts/SangajiKai-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F}
+@font-face{font-family:'Aksara Bima';src:url('/bima/fonts/SangajiKai-Regular.woff2?v=eda20fd1') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE01}
 .aks[lang="bhp-Bugi"]{font-family:'Aksara Bima',sans-serif}
-@font-face{font-family:'Aksara Kanayatn';src:url('/kanayatn/fonts/AdilTalino-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E100-E12F}
+@font-face{font-family:'Aksara Kanayatn';src:url('/kanayatn/fonts/AdilTalino-Regular.woff2?v=ee3c4efd') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E100-E12F}
 .aks[lang="knx"]{font-family:'Aksara Kanayatn',sans-serif}
-@font-face{font-family:'Aksara Bilang';src:url('/bilang/fonts/ElongMaliung-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A15,U+1A17-1A1B,U+1A1E-1A1F}
+@font-face{font-family:'Aksara Bilang';src:url('/bilang/fonts/ElongMaliung-Regular.woff2?v=db82ff45') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A15,U+1A17-1A1B,U+1A1E-1A1F}
 .aks[lang="bug-x-bilang"]{font-family:'Aksara Bilang',sans-serif}
-@font-face{font-family:'Aksara Sumbawa';src:url('/sumbawa/fonts/Lawas-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE02}
+@font-face{font-family:'Aksara Sumbawa';src:url('/sumbawa/fonts/Lawas-Regular.woff2?v=63a36f79') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE02}
 .aks[lang="smw-Bugi"]{font-family:'Aksara Sumbawa',sans-serif}
-@font-face{font-family:'Aksara Sunda Kuno';src:url('/sunda-kuno/fonts/Pakuan-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:130%;unicode-range:U+25CC,U+1B80-1BBF,U+1CC0-1CC7,U+11F48-11F4A,U+FE00-FE01}
+@font-face{font-family:'Aksara Sunda Kuno';src:url('/sunda-kuno/fonts/Pakuan-Regular.woff2?v=8ea86dd0') format('woff2');font-weight:400 700;font-display:swap;size-adjust:130%;unicode-range:U+25CC,U+1B80-1BBF,U+1CC0-1CC7,U+11F48-11F4A,U+FE00-FE01}
 .aks[lang="osn-Sund"]{font-family:'Aksara Sunda Kuno',sans-serif}
-@font-face{font-family:'Aksara Lota';src:url('/lota/fonts/Kelimutu-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+FE00}
+@font-face{font-family:'Aksara Lota';src:url('/lota/fonts/Kelimutu-Regular.woff2?v=751eeed6') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+FE00}
 .aks[lang="end-Bugi"]{font-family:'Aksara Lota',sans-serif}
-@font-face{font-family:'Aksara Gayo';src:url('/gayo/fonts/LutTawar-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:145%;unicode-range:U+E140-E15F}
+@font-face{font-family:'Aksara Gayo';src:url('/gayo/fonts/LutTawar-Regular.woff2?v=a1040b35') format('woff2');font-weight:400 700;font-display:swap;size-adjust:145%;unicode-range:U+E140-E15F}
 .aks[lang="gay"]{font-family:'Aksara Gayo',sans-serif}
-@font-face{font-family:'Aksara Pallawa';src:url('/pallawa/fonts/Yupa-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+25CC,U+11F00-11F44}
+@font-face{font-family:'Aksara Pallawa';src:url('/pallawa/fonts/Yupa-Regular.woff2?v=af4729ca') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+25CC,U+11F00-11F44}
 .aks[lang="sa-Kawi"]{font-family:'Aksara Pallawa',sans-serif}
 .aks[lang="ms-Arab"]{font-family:'Aksara Jawi','Noto Naskh Arabic',serif;direction:rtl;unicode-bidi:isolate;text-align:left}
 /* Warna aksen tiap aksara, sama dengan situsnya masing-masing */
@@ -614,13 +614,13 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .sundakuno{--aksen:light-dark(#4a6273,#a8c2d2)}
 .lota{--aksen:light-dark(#7b3a2a,#e7a48f)}
 .gayo{--aksen:light-dark(#a8381c,#f2a080)}
-@font-face{font-family:'Aksara Alifuru';src:url('/alifuru/fonts/Nunusaku-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:130%;unicode-range:U+E180-E1AA}
+@font-face{font-family:'Aksara Alifuru';src:url('/alifuru/fonts/Nunusaku-Regular.woff2?v=22626dde') format('woff2');font-weight:400 700;font-display:swap;size-adjust:130%;unicode-range:U+E180-E1AA}
 .aks[lang="id-Qaaa"]{font-family:'Aksara Alifuru',sans-serif}
 .alifuru{--aksen:light-dark(#0c6a70,#6fcfc8)}
-@font-face{font-family:'Aksara Iban';src:url('/iban/fonts/BatangAi-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E1C0-E1FA}
+@font-face{font-family:'Aksara Iban';src:url('/iban/fonts/BatangAi-Regular.woff2?v=f4e2b4d9') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E1C0-E1FA}
 .aks[lang="iba-Qaaa"]{font-family:'Aksara Iban',sans-serif}
 .iban{--aksen:light-dark(#9b2c1f,#f19a7e)}
-@font-face{font-family:'Aksara Lampung';src:url('/lampung/fonts/Pesagi-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:115%;unicode-range:U+E200-E234}
+@font-face{font-family:'Aksara Lampung';src:url('/lampung/fonts/Pesagi-Regular.woff2?v=f8026c8c') format('woff2');font-weight:400 700;font-display:swap;size-adjust:115%;unicode-range:U+E200-E234}
 .aks[lang="ljp-Qaaa"]{font-family:'Aksara Lampung',sans-serif}
 .lampung{--aksen:light-dark(#8a5a00,#e9b949)}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
@@ -783,7 +783,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
     <a class="kartu bima" href="/bima/">
       <span class="aks" lang="bhp-Bugi" aria-hidden="true">ᨕᨀᨛᨔᨑ ᨅᨗᨆ</span>
       <h2>Aksara Bima</h2>
-      <p>Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai buatan sendiri, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.</p>
+      <p>Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai, turunan font Bima Baru karya Ridwan Maulana, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.</p>
       <span class="lanjut">Buka alih aksara Bima →</span>
     </a>
     <a class="kartu kanayatn" href="/kanayatn/">
@@ -844,7 +844,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
   <section class="tentang" aria-labelledby="tentang-judul">
     <h2 id="tentang-judul">Tentang alih aksara Nusantara</h2>
     <p>Alih aksara adalah mengubah tulisan dari satu sistem huruf ke sistem lain, misalnya dari huruf Latin ke aksara Jawa atau aksara Sunda. Di aksara.terus.in kamu cukup mengetik dalam huruf Latin, lalu aksaranya langsung muncul lengkap dengan pasangan, tanda vokal, dan tanda baca, sesuai aturan tiap aksara. Tulisan aksara juga bisa diubah kembali ke Latin.</p>
-    <p>Setiap aksara punya pembuat gambar untuk media sosial dan halaman dokumen yang bisa dicetak atau disimpan sebagai PDF. Sebagian juga punya pelajaran untuk belajar membaca dan menulis dari dasar. Semuanya gratis, tanpa instal dan tanpa daftar, dan berjalan di browser, sehingga teksmu tidak dikirim ke server. Aksara yang belum ada di Unicode, seperti Minangkabau, Pallawa, Incung, Bima, Kanayatn, Bilang-bilang, Satera Jontal, Lota, dan Gayo, ditampilkan dengan font khusus: Tambo Alam, Yupa, Sangaji Kai, Adil Talino, dan Lut Tawar buatan sendiri, serta Tanjung Tanah, Elong Maliung, Lawas, dan Kelimutu, turunan font Incoung, Bilangbilang, SateraJontal 2, dan LotaEnde karya Ridwan Maulana. Aksara Sunda Kuno ditampilkan dengan font Pakuan, yang memberi bentuk naskah lama pada kode aksara Sunda.</p>
+    <p>Setiap aksara punya pembuat gambar untuk media sosial dan halaman dokumen yang bisa dicetak atau disimpan sebagai PDF. Sebagian juga punya pelajaran untuk belajar membaca dan menulis dari dasar. Semuanya gratis, tanpa instal dan tanpa daftar, dan berjalan di browser, sehingga teksmu tidak dikirim ke server. Aksara yang belum ada di Unicode, seperti Minangkabau, Pallawa, Incung, Bima, Kanayatn, Bilang-bilang, Satera Jontal, Lota, dan Gayo, ditampilkan dengan font khusus: Tambo Alam, Yupa, Adil Talino, dan Lut Tawar buatan sendiri, serta Tanjung Tanah, Sangaji Kai, Elong Maliung, Lawas, dan Kelimutu, turunan font Incoung, Bima Baru, Bilangbilang, SateraJontal 2, dan LotaEnde karya Ridwan Maulana. Aksara Sunda Kuno ditampilkan dengan font Pakuan, yang memberi bentuk naskah lama pada kode aksara Sunda.</p>
   </section>
 </div></main>
 <footer><div class="wrap">© 2026 Mahesa Muhammad Elba · <a href="https://github.com/mahessassin">GitHub</a></div></footer>
