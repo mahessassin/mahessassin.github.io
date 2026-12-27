@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Aksara Nusantara: nama dua puluh lima aksara ditulis dalam aksaranya masing-masing">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Alih Aksara Nusantara">
-<meta name="twitter:description" content="Alih aksara Latin ke dua puluh lima aksara Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis di browser.">
+<meta name="twitter:description" content="Alih aksara Latin ke dua puluh lima aksara di Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis di browser.">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -698,7 +698,7 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 @font-face{font-family:'Aksara Cia-Cia';src:url('/cia-cia/fonts/NotoSansKR-CiaCia-Regular.woff2?v=82a56261') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3}
 .aks[lang="cia-Hang"]{font-family:'Aksara Cia-Cia',sans-serif;word-break:keep-all}
 .ciacia{--aksen:light-dark(#2d5aa8,#a9c2f2)}
-.wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
 header{background:var(--hero);padding:clamp(56px,10vw,120px) 0 clamp(72px,10vw,120px)}
 .kepala{display:grid;gap:clamp(28px,5vw,48px);align-items:center}
 @media (min-width:800px){.kepala{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -716,21 +716,44 @@ h1 i{display:block;font-style:italic;color:var(--aksen)}
 .butir small{font:600 14px var(--sans);color:var(--soft)}
 .butir:hover small,.butir:focus-visible small{color:var(--aksen)}
 .butir:focus-visible{outline:2px solid var(--aksen);outline-offset:6px;border-radius:8px}
-.titik{display:flex;gap:0;margin-left:-11px;max-width:calc(100% + 11px)}
-.titik button{flex:0 1 28px;min-width:18px;height:30px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
-.titik button::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--aksen);opacity:.3;transition:opacity .3s,transform .3s}
-.titik button[aria-pressed=true]::before{opacity:1;transform:scale(1.25)}
-.titik button:focus-visible{outline:2px solid var(--aksen);outline-offset:-4px;border-radius:50%}
+.kendali{display:flex;align-items:center;gap:4px;margin-left:-10px;color:var(--soft);font:600 13px var(--sans);font-variant-numeric:tabular-nums}
+.kendali button{width:40px;height:40px;border:0;border-radius:50%;background:none;color:var(--aksen);font:400 26px/1 var(--serif);cursor:pointer;transition:background .2s,color .4s}
+.kendali button:hover{background:var(--hover)}.kendali button:focus-visible{outline:2px solid var(--aksen);outline-offset:-2px}
+.kendali span{min-width:4.2em;text-align:center}
 main{flex:1;margin-top:clamp(-56px,-6vw,-40px)}
-.daftar{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-a.kartu{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 30px 60px -30px #2a241c40,0 2px 6px -2px #2a241c14;transition:border-color .2s,transform .2s}
+.alat-cari{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px;box-shadow:0 30px 60px -30px #2a241c40,0 2px 6px -2px #2a241c14}
+.cari{flex:1 1 260px;display:flex;align-items:center;gap:10px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:0 16px;background:var(--bg)}
+.cari:focus-within{border-color:var(--aksen)}
+.cari input{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--ink);font:500 16px var(--sans);outline:none}
+.cari input::-webkit-search-cancel-button{cursor:pointer}
+.lompat{display:flex;flex-wrap:wrap;gap:4px 14px}
+.lompat a{color:var(--soft);font-size:14px;font-weight:600;text-decoration:none;padding:6px 0}
+.lompat a:hover,.lompat a:focus-visible{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+[hidden]{display:none!important}
+.kosong{margin:40px 0 0;color:var(--soft)}
+.wilayah{margin-top:clamp(36px,5vw,52px);scroll-margin-top:24px}
+.wilayah h2{font:500 28px/1.15 var(--serif);margin:0 0 14px;display:flex;align-items:baseline;gap:10px}
+.wilayah h2 small{font:600 13px var(--sans);color:var(--soft)}
+.daftar{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(196px,1fr))}
+@media (max-width:520px){.daftar{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+a.kartu{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;transition:border-color .2s,transform .2s}
 a.kartu:hover{border-color:var(--aksen);transform:translateY(-2px)}
 a.kartu:focus-visible{outline:2px solid var(--aksen);outline-offset:3px}
-.kartu .aks{display:flex;align-items:center;height:64px;font-size:40px;line-height:1;color:var(--aksen)}
-.kartu h2{font:500 30px/1.15 var(--serif);margin:6px 0 0}
-.kartu p{margin:10px 0 0;color:var(--soft);font-size:15px}
+.kartu .aks{display:flex;align-items:center;height:52px;font-size:32px;line-height:1;color:var(--aksen);white-space:nowrap;overflow:hidden}
+.kartu h3{font:500 22px/1.15 var(--serif);margin:8px 0 0}
+.kartu p{margin:4px 0 0;color:var(--soft);font-size:13.5px;line-height:1.45}
+.tanda-tanda{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto;padding-top:10px}
+.tanda{font:600 11px/1 var(--sans);color:var(--aksen);border:1px solid color-mix(in srgb,var(--aksen) 35%,transparent);border-radius:999px;padding:4px 8px}
+@media (max-width:520px){a.kartu{padding:14px 14px 12px}.kartu .aks{height:44px;font-size:26px}.kartu h3{font-size:19px}.kartu p{font-size:12.5px}}
+.penjelasan{margin-top:clamp(48px,7vw,72px);border-top:1px solid var(--line);padding-top:12px}
+.penjelasan summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}
+.penjelasan summary::-webkit-details-marker{display:none}
+.penjelasan summary::after{content:'+';font:400 24px var(--sans);color:var(--soft)}.penjelasan[open] summary::after{content:'−'}
+.penjelasan h2{font:500 26px/1.2 var(--serif);margin:8px 0}
+.penjelasan dl{columns:2 340px;column-gap:40px;margin:16px 0 0}
+.penjelasan dt{font-weight:600;break-after:avoid}.penjelasan dt a{color:inherit}
+.penjelasan dd{margin:2px 0 16px;color:var(--soft);font-size:14.5px;break-inside:avoid}
 .tentang{margin:clamp(56px,8vw,88px) 0 0;max-width:62ch}.tentang h2{font:500 32px/1.15 var(--serif);margin:0 0 8px}.tentang p{color:var(--soft);margin:12px 0 0}
-.kartu .lanjut{display:inline-block;margin-top:18px;font-weight:600;font-size:14px;color:var(--aksen)}
 footer{padding:48px 0 96px;color:var(--soft);font-size:13px}
 footer a{color:inherit}
 /* Tombol traktir melayang, sama dengan halaman alih aksara */
@@ -741,7 +764,7 @@ a.traktir svg{flex:none;color:var(--aksen);width:22px;height:22px}
 a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
 
 @media (max-width:640px){a.traktir{width:52px;height:52px;padding:0;justify-content:center}a.traktir svg{width:22px;height:22px}a.traktir span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
-@media (prefers-reduced-motion:reduce){a.kartu,a.traktir,.butir,.titik button::before{transition:none}a.kartu:hover{transform:none}.butir{transform:none}}
+@media (prefers-reduced-motion:reduce){a.kartu,a.traktir,.butir,.kendali button{transition:none}a.kartu:hover{transform:none}.butir{transform:none}}
 @media print{a.traktir{display:none}}
 </style>
 <script src="/alat/analitik.js"></script>
@@ -751,7 +774,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
   <div>
     <p class="salam">aksara.terus.in</p>
     <h1>Aksara <i>Nusantara</i></h1>
-    <p class="lead">Alih aksara Latin ke dua puluh lima aksara Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
+    <p class="lead">Alih aksara Latin ke dua puluh lima aksara di Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
   </div>
   <div class="putar" role="region" aria-label="Nama tiap aksara dalam tulisannya sendiri">
     <div class="daftar-putar">
@@ -781,162 +804,255 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       <a class="butir bonda" href="/bonda/"><span class="aks" lang="swu-Qaaa"> </span><small>Aksara Bonda →</small></a>
       <a class="butir ciacia" href="/cia-cia/"><span class="aks" lang="cia-Hang">찌아-찌아</span><small>Hangeul Cia-Cia →</small></a>
     </div>
-    <div class="titik" role="group" aria-label="Pilih aksara"><button type="button" class="sunda" aria-label="Tampilkan Aksara Sunda" aria-pressed="true"></button><button type="button" class="jawa" aria-label="Tampilkan Aksara Jawa" aria-pressed="false"></button><button type="button" class="kawi" aria-label="Tampilkan Aksara Kawi" aria-pressed="false"></button><button type="button" class="bali" aria-label="Tampilkan Aksara Bali" aria-pressed="false"></button><button type="button" class="batak" aria-label="Tampilkan Surat Batak" aria-pressed="false"></button><button type="button" class="rejang" aria-label="Tampilkan Aksara Rejang" aria-pressed="false"></button><button type="button" class="lontara" aria-label="Tampilkan Aksara Lontara" aria-pressed="false"></button><button type="button" class="burung" aria-label="Tampilkan Aksara Burung" aria-pressed="false"></button><button type="button" class="jawi" aria-label="Tampilkan huruf Jawi" aria-pressed="false"></button><button type="button" class="minang" aria-label="Tampilkan Aksara Minangkabau" aria-pressed="false"></button><button type="button" class="pallawa" aria-label="Tampilkan Aksara Pallawa" aria-pressed="false"></button><button type="button" class="incung" aria-label="Tampilkan Aksara Incung" aria-pressed="false"></button><button type="button" class="bima" aria-label="Tampilkan Aksara Bima" aria-pressed="false"></button><button type="button" class="kanayatn" aria-label="Tampilkan Aksara Kanayatn" aria-pressed="false"></button><button type="button" class="bilang" aria-label="Tampilkan Lontara Bilang-bilang" aria-pressed="false"></button><button type="button" class="sumbawa" aria-label="Tampilkan Satera Jontal" aria-pressed="false"></button><button type="button" class="sundakuno" aria-label="Tampilkan Aksara Sunda Kuno" aria-pressed="false"></button><button type="button" class="lota" aria-label="Tampilkan Aksara Lota" aria-pressed="false"></button><button type="button" class="gayo" aria-label="Tampilkan Aksara Gayo" aria-pressed="false"></button><button type="button" class="alifuru" aria-label="Tampilkan Aksara Alifuru" aria-pressed="false"></button><button type="button" class="iban" aria-label="Tampilkan Aksara Iban" aria-pressed="false"></button><button type="button" class="lampung" aria-label="Tampilkan Aksara Lampung" aria-pressed="false"></button><button type="button" class="malesung" aria-label="Tampilkan Aksara Malesung" aria-pressed="false"></button><button type="button" class="bonda" aria-label="Tampilkan Aksara Bonda" aria-pressed="false"></button><button type="button" class="ciacia" aria-label="Tampilkan Hangeul Cia-Cia" aria-pressed="false"></button></div>
+    <div class="kendali"><button type="button" id="sebelum" aria-label="Aksara sebelumnya">‹</button><span id="urutan" aria-live="off">1 / 25</span><button type="button" id="sesudah" aria-label="Aksara berikutnya">›</button></div>
   </div>
 </div></header>
 <main><div class="wrap">
-  <div class="daftar">
-    <a class="kartu sunda" href="/sunda/">
-      <span class="aks" lang="su-Sund" aria-hidden="true">ᮞᮥᮔ᮫ᮓ</span>
-      <h2>Aksara Sunda</h2>
-      <p>Alih aksara Latin ke aksara Sunda dan sebaliknya, pembuat gambar untuk media sosial, dokumen, font Sunda Pasangan, dan keyboard Keyman.</p>
-      <span class="lanjut">Buka alih aksara Sunda →</span>
-    </a>
-    <a class="kartu jawa" href="/jawa/">
-      <span class="aks" lang="jv-Java" aria-hidden="true">ꦗꦮ</span>
-      <h2>Aksara Jawa</h2>
-      <p>Alih aksara Latin ke aksara Jawa (hanacaraka) dan sebaliknya, lengkap dengan pasangan, murda, dan swara, plus pembuat gambar dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Jawa →</span>
-    </a>
-    <a class="kartu kawi" href="/kawi/">
-      <span class="aks" lang="kaw-Kawi" aria-hidden="true">𑼒𑼮𑼶</span>
-      <h2>Aksara Kawi</h2>
-      <p>Aksara prasasti dan lontar Jawa Kuno. Alih aksara dengan ejaan ilmiah, kutipan kakawin, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Kawi →</span>
-    </a>
-    <a class="kartu bali" href="/bali/">
-      <span class="aks" lang="ban-Bali" aria-hidden="true">ᬩᬮᬶ</span>
-      <h2>Aksara Bali</h2>
-      <p>Alih aksara Latin ke aksara Bali dan sebaliknya, lengkap dengan gantungan dan huruf Kawi, ungkapan Bali, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Bali →</span>
-    </a>
-    <a class="kartu batak" href="/batak/">
-      <span class="aks" lang="bbc-Batk" aria-hidden="true">ᯅᯖᯂ᯲</span>
-      <h2>Surat Batak</h2>
-      <p>Alih aksara Latin ke surat Batak dan sebaliknya untuk Toba, Karo, Simalungun, Angkola-Mandailing, dan Pakpak, lengkap dengan umpasa, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Batak →</span>
-    </a>
-    <a class="kartu rejang" href="/rejang/">
-      <span class="aks" lang="rej-Rjng" aria-hidden="true">ꤰꤱꤲ</span>
-      <h2>Aksara Rejang</h2>
-      <p>Alih aksara Latin ke aksara Rejang (Ka Ga Nga) dan sebaliknya, lengkap dengan tanda vokal, tanda akhir, virama, huruf ngimbang, semboyan, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Rejang →</span>
-    </a>
-    <a class="kartu lontara" href="/lontara/">
-      <span class="aks" lang="bug-Bugi" aria-hidden="true">ᨒᨚᨈᨑ</span>
-      <h2>Aksara Lontara</h2>
-      <p>Alih aksara Latin ke aksara Lontara dan sebaliknya untuk bahasa Bugis dan Makassar, lengkap dengan huruf ngka, mpa, nra, nca, pappaseng, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Lontara →</span>
-    </a>
-    <a class="kartu burung" href="/burung/">
-      <span class="aks" lang="mak-Maka" aria-hidden="true">𑻪𑻢-𑻪𑻢</span>
-      <h2>Aksara Burung</h2>
-      <p>Alih aksara Latin ke aksara Burung (jangang-jangang, aksara Makassar lama) dan sebaliknya, lengkap dengan tanda vokal, tanda angka, ungkapan Makassar, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Burung →</span>
-    </a>
-    <a class="kartu jawi" href="/jawi/">
-      <span class="aks" lang="ms-Arab" aria-hidden="true">جاوي</span>
-      <h2>Huruf Jawi</h2>
-      <p>Alih aksara Latin ke huruf Jawi (Arab-Melayu) untuk bahasa Melayu dan Indonesia, ditulis dari kanan ke kiri dengan ejaan baku, lengkap dengan peribahasa Melayu, Gurindam Dua Belas, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Jawi →</span>
-    </a>
-    <a class="kartu minang" href="/minang/">
-      <span class="aks" lang="min" aria-hidden="true"></span>
-      <h2>Aksara Minangkabau</h2>
-      <p>Alih aksara Latin ke aksara Minangkabau versi tabel Tambo Alam. Aksara ini belum ada di Unicode dan belum lengkap: ca, ja, nya, dan ya ditulis Latin dalam kotak. Lengkap dengan pepatah Minang, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Minangkabau →</span>
-    </a>
-    <a class="kartu pallawa" href="/pallawa/">
-      <span class="aks" lang="sa-Kawi" aria-hidden="true">𑼄𑼒𑽂𑼱𑼬 𑼦𑼭𑽂𑼭𑼮</span>
-      <h2>Aksara Pallawa</h2>
-      <p>Aksara prasasti tertua di Nusantara: Yupa Kutai dan prasasti Tarumanagara. Aksara ini belum ada di Unicode, jadi ditulis dengan kode Kawi dan ditampilkan dengan font Yupa buatan sendiri. Ejaan Sanskerta, kutipan prasasti, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Pallawa →</span>
-    </a>
-    <a class="kartu incung" href="/incung/">
-      <span class="aks" lang="kvr-Rjng" aria-hidden="true">ꥆꤰ꥓ꤼꤽ ꥆꥇꤻ꥓ꤹꥈꥏ</span>
-      <h2>Aksara Incung</h2>
-      <p>Aksara Kerinci dari dataran tinggi Jambi, ditulis miring. Belum ada di Unicode, jadi ditulis dengan kode Rejang dan ditampilkan dengan font Tanjung Tanah, turunan font Incoung karya Ridwan Maulana, lengkap dengan huruf gugus, kata-kata Kerinci, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Incung →</span>
-    </a>
-    <a class="kartu bima" href="/bima/">
-      <span class="aks" lang="bhp-Bugi" aria-hidden="true">ᨕᨀᨛᨔᨑ ᨅᨗᨆ</span>
-      <h2>Aksara Bima</h2>
-      <p>Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai, turunan font Bima Baru karya Ridwan Maulana, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Bima →</span>
-    </a>
-    <a class="kartu kanayatn" href="/kanayatn/">
-      <span class="aks" lang="knx" aria-hidden="true"> </span>
-      <h2>Aksara Kanayatn</h2>
-      <p>Aksara alfabet Dayak Kanayatn dari Kalimantan Barat, satu huruf untuk satu bunyi. Belum ada di Unicode, jadi ditampilkan dengan font Adil Talino buatan sendiri, lengkap dengan huruf ng, huruf gabungan tn, angka Kanayatn, kata-kata Kanayatn, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Kanayatn →</span>
-    </a>
-    <a class="kartu bilang" href="/bilang/">
-      <span class="aks" lang="bug-x-bilang" aria-hidden="true">ᨒᨚᨈᨑ ᨅᨗᨒ-ᨅᨗᨒ</span>
-      <h2>Lontara Bilang-bilang</h2>
-      <p>Sandi aksara Bugis yang hurufnya diambil dari angka Arab menurut nilai abjad, dipakai dalam sastra dan catatan rahasia. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Elong Maliung, turunan font Bilangbilang karya Ridwan Maulana, lengkap dengan tanda vokal, huruf sengau, pappaseng Bugis, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Bilang-bilang →</span>
-    </a>
-    <a class="kartu sumbawa" href="/sumbawa/">
-      <span class="aks" lang="smw-Bugi" aria-hidden="true">ᨔᨈᨙᨑ ᨍᨚᨊᨛᨈᨒᨛ</span>
-      <h2>Satera Jontal</h2>
-      <p>Aksara bahasa Sumbawa dari Tana Samawa, Pulau Sumbawa bagian barat, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Lawas, turunan font SateraJontal 2 karya Ridwan Maulana, lengkap dengan tanda vokal, tanda pemati, huruf serapan, ragam Ano Rawi dan Ano Siyop, kata-kata Sumbawa, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Satera Jontal →</span>
-    </a>
-    <a class="kartu sundakuno" href="/sunda-kuno/">
-      <span class="aks" lang="osn-Sund" aria-hidden="true">ᮞᮥᮔ᮪ᮓ ᮊᮥᮔ</span>
-      <h2>Aksara Sunda Kuno</h2>
-      <p>Aksara naskah lontar dan prasasti Kerajaan Sunda, seperti Prasasti Batutulis, Prasasti Kawali, dan Siksa Kandang Karesian. Ditulis dengan kode Unicode Sunda dan ditampilkan dengan font Pakuan buatan sendiri yang miring dan bersudut seperti di naskah, lengkap dengan n akhir, k akhir, tra, ro, angka Sunda Kuno, kutipan naskah, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Sunda Kuno →</span>
-    </a>
-    <a class="kartu lota" href="/lota/">
-      <span class="aks" lang="end-Bugi" aria-hidden="true">ᨒᨚᨈ ᨕᨙᨋᨙ</span>
-      <h2>Aksara Lota</h2>
-      <p>Aksara bahasa Ende dari pesisir Flores, Nusa Tenggara Timur. <i>Lota</i> berarti daun lontar. Kerabat aksara Lontara yang belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Kelimutu, turunan font LotaEnde karya Ridwan Maulana, lengkap dengan tanda vokal, tanda pemati, huruf gugus sengau, huruf khusus bahasa Ende, kata-kata Ende, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Lota →</span>
-    </a>
-    <a class="kartu gayo" href="/gayo/">
-      <span class="aks" lang="gay" aria-hidden="true"> </span>
-      <h2>Aksara Gayo</h2>
-      <p>Rasi Gayo, aksara bahasa Gayo dari dataran tinggi Aceh: Takengon, Bener Meriah, dan Gayo Lues. Alfabet dengan sembilan huruf vokal yang diperkenalkan pada 2017 dan belum ada di Unicode, jadi ditampilkan dengan font Lut Tawar buatan sendiri, lengkap dengan huruf sengau ng dan ny, kata-kata Gayo, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Gayo →</span>
-    </a>
-    <a class="kartu alifuru" href="/alifuru/">
-      <span class="aks" lang="id-Qaaa" aria-hidden="true"></span>
-      <h2>Aksara Alifuru</h2>
-      <p>Aksara dari Maluku yang hurufnya diambil dari ragam hias orang Alifuru di Pulau Seram: 21 huruf dan angka 0 sampai 10. Aksara kreasi modern yang belum ada di Unicode, jadi ditampilkan dengan font Nunusaku buatan sendiri, lengkap dengan pembuat gambar dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Alifuru →</span>
-    </a>
-    <a class="kartu iban" href="/iban/">
-      <span class="aks" lang="iba-Qaaa" aria-hidden="true"> </span>
-      <h2>Aksara Iban</h2>
-      <p>Aksara Dunging atau Urup Iban, aksara bahasa Iban dari Sarawak yang diciptakan Dunging anak Gunggu pada 1947: 16 konsonan serta simbol vokal dan rima, 59 simbol semuanya. Belum ada di Unicode, jadi ditampilkan dengan font Batang Ai buatan sendiri, lengkap dengan kata-kata Iban, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Iban →</span>
-    </a>
-    <a class="kartu lampung" href="/lampung/">
-      <span class="aks" lang="ljp-Qaaa" aria-hidden="true"> </span>
-      <h2>Aksara Lampung</h2>
-      <p>Had Lampung, aksara orang Lampung di Sumatra bagian selatan dan turunan aksara Kawi: 19 huruf induk, anak huruf, dan nengen, mengikuti bentuk baku 1985 yang diajarkan di sekolah. Belum ada di Unicode, jadi ditampilkan dengan font Pesagi, turunan font Lampung karya Ridwan Maulana, lengkap dengan kata-kata Lampung, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Lampung →</span>
-    </a>
-    <a class="kartu malesung" href="/malesung/">
-      <span class="aks" lang="tnt-Qaaa" aria-hidden="true"></span>
-      <h2>Aksara Malesung</h2>
-      <p>Aksara Malesung dari tanah Minahasa, Sulawesi Utara, yang dikenal kembali lewat buku H. M. Taulu (1980). Pilih sistem Niawesang, Ruangapulu, atau suku kata Abadaga. Belum ada di Unicode, jadi ditampilkan dengan font Pinawetengan buatan sendiri, lengkap dengan kata-kata Minahasa, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Malesung →</span>
-    </a>
-    <a class="kartu bonda" href="/bonda/">
-      <span class="aks" lang="swu-Qaaa" aria-hidden="true"> </span>
-      <h2>Aksara Bonda</h2>
-      <p>Aksara Bonda atau aksara Suwawa dari Suwawa, Gorontalo: lima vokal dan lima belas konsonan bergaris bersudut seperti sandi kotak, sebagian bertitik, mengikuti catatan Bapak Tajabu (1997). Belum ada di Unicode, jadi ditampilkan dengan font Lombongo buatan sendiri, lengkap dengan kata-kata Gorontalo, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Bonda →</span>
-    </a>
-    <a class="kartu ciacia" href="/cia-cia/">
-      <span class="aks" lang="cia-Hang" aria-hidden="true">찌아-찌아</span>
-      <h2>Hangeul Cia-Cia</h2>
-      <p>Bahasa Cia-Cia dari Baubau, Buton, yang sejak 2009 diajarkan di sekolah dengan Hangeul, aksara Korea. Ejaannya mengikuti buku Bahasa Cia-Cia 1: huruf tegang untuk p t k c, huruf kuno ㅸ untuk w, dan l ganda, lengkap dengan kata-kata Buton, pembuat gambar, dan dokumen.</p>
-      <span class="lanjut">Buka alih aksara Cia-Cia →</span>
-    </a>
+  <div class="alat-cari">
+    <label class="cari"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="cari" placeholder="Cari aksara, suku, atau daerah" aria-label="Cari aksara, suku, atau daerah" autocomplete="off" spellcheck="false"></label>
+    <nav class="lompat" aria-label="Lompat ke wilayah"><a href="#sumatra">Sumatra</a><a href="#jawa-bali">Jawa dan Bali</a><a href="#kalimantan">Kalimantan</a><a href="#sulawesi">Sulawesi</a><a href="#nusa-tenggara">Nusa Tenggara</a><a href="#maluku">Maluku</a><a href="#kuno">Aksara kuno dan lintas daerah</a></nav>
   </div>
+  <p class="kosong" id="kosong" hidden>Tidak ada aksara yang cocok. Coba nama suku atau daerahnya, misalnya Bugis, Kerinci, atau Minahasa.</p>
+  <section class="wilayah" id="sumatra" aria-labelledby="sumatra-judul">
+    <h2 id="sumatra-judul">Sumatra <small>6</small></h2>
+    <div class="daftar">
+      <a class="kartu gayo" href="/gayo/" data-cari="aksara gayo gayo, aceh tengah aceh gayo">
+        <span class="aks" lang="gay" aria-hidden="true"> </span>
+        <h3>Aksara Gayo</h3>
+        <p>Gayo, Aceh Tengah</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu batak" href="/batak/" data-cari="surat batak toba, karo, mandailing, simalungun, pakpak surat batak batak">
+        <span class="aks" lang="bbc-Batk" aria-hidden="true">ᯅᯖᯂ᯲</span>
+        <h3>Surat Batak</h3>
+        <p>Toba, Karo, Mandailing, Simalungun, Pakpak</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu minang" href="/minang/" data-cari="aksara minangkabau sumatra barat tambo minangkabau minang">
+        <span class="aks" lang="min" aria-hidden="true"></span>
+        <h3>Aksara Minangkabau</h3>
+        <p>Sumatra Barat</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu incung" href="/incung/" data-cari="aksara incung kerinci, jambi surat incung kaganga incung">
+        <span class="aks" lang="kvr-Rjng" aria-hidden="true">ꥆꤰ꥓ꤼꤽ ꥆꥇꤻ꥓ꤹꥈꥏ</span>
+        <h3>Aksara Incung</h3>
+        <p>Kerinci, Jambi</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu rejang" href="/rejang/" data-cari="aksara rejang rejang, bengkulu kaganga ka-ga-nga surat ulu rejang">
+        <span class="aks" lang="rej-Rjng" aria-hidden="true">ꤰꤱꤲ</span>
+        <h3>Aksara Rejang</h3>
+        <p>Rejang, Bengkulu</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu lampung" href="/lampung/" data-cari="aksara lampung lampung had lampung kaganga lampung">
+        <span class="aks" lang="ljp-Qaaa" aria-hidden="true"> </span>
+        <h3>Aksara Lampung</h3>
+        <p>Lampung</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="wilayah" id="jawa-bali" aria-labelledby="jawa-bali-judul">
+    <h2 id="jawa-bali-judul">Jawa dan Bali <small>4</small></h2>
+    <div class="daftar">
+      <a class="kartu sunda" href="/sunda/" data-cari="aksara sunda jawa barat dan banten sunda baku priangan sunda">
+        <span class="aks" lang="su-Sund" aria-hidden="true">ᮞᮥᮔ᮫ᮓ</span>
+        <h3>Aksara Sunda</h3>
+        <p>Jawa Barat dan Banten</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu sundakuno" href="/sunda-kuno/" data-cari="aksara sunda kuno naskah sunda lama sunda buhun sundakuno">
+        <span class="aks" lang="osn-Sund" aria-hidden="true">ᮞᮥᮔ᮪ᮓ ᮊᮥᮔ</span>
+        <h3>Aksara Sunda Kuno</h3>
+        <p>Naskah Sunda lama</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu jawa" href="/jawa/" data-cari="aksara jawa jawa tengah, yogyakarta, jawa timur hanacaraka carakan jawa">
+        <span class="aks" lang="jv-Java" aria-hidden="true">ꦗꦮ</span>
+        <h3>Aksara Jawa</h3>
+        <p>Jawa Tengah, Yogyakarta, Jawa Timur</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu bali" href="/bali/" data-cari="aksara bali bali dan lombok hanacaraka bali">
+        <span class="aks" lang="ban-Bali" aria-hidden="true">ᬩᬮᬶ</span>
+        <h3>Aksara Bali</h3>
+        <p>Bali dan Lombok</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="wilayah" id="kalimantan" aria-labelledby="kalimantan-judul">
+    <h2 id="kalimantan-judul">Kalimantan <small>2</small></h2>
+    <div class="daftar">
+      <a class="kartu kanayatn" href="/kanayatn/" data-cari="aksara kanayatn dayak kanayatn, kalimantan barat dayak kanayatn">
+        <span class="aks" lang="knx" aria-hidden="true"> </span>
+        <h3>Aksara Kanayatn</h3>
+        <p>Dayak Kanayatn, Kalimantan Barat</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu iban" href="/iban/" data-cari="aksara iban iban, kalimantan barat dunging sarawak dayak iban">
+        <span class="aks" lang="iba-Qaaa" aria-hidden="true"> </span>
+        <h3>Aksara Iban</h3>
+        <p>Iban, Kalimantan Barat</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="wilayah" id="sulawesi" aria-labelledby="sulawesi-judul">
+    <h2 id="sulawesi-judul">Sulawesi <small>6</small></h2>
+    <div class="daftar">
+      <a class="kartu lontara" href="/lontara/" data-cari="aksara lontara bugis dan makassar urupu sulapa eppa sulawesi selatan lontara">
+        <span class="aks" lang="bug-Bugi" aria-hidden="true">ᨒᨚᨈᨑ</span>
+        <h3>Aksara Lontara</h3>
+        <p>Bugis dan Makassar</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu burung" href="/burung/" data-cari="aksara burung makassar jangang-jangang jangangjangang sulawesi selatan burung">
+        <span class="aks" lang="mak-Maka" aria-hidden="true">𑻪𑻢-𑻪𑻢</span>
+        <h3>Aksara Burung</h3>
+        <p>Makassar</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu bilang" href="/bilang/" data-cari="lontara bilang-bilang bugis, sandi rahasia bilang-bilang lontara sulawesi selatan bilang">
+        <span class="aks" lang="bug-x-bilang" aria-hidden="true">ᨒᨚᨈᨑ ᨅᨗᨒ-ᨅᨗᨒ</span>
+        <h3>Lontara Bilang-bilang</h3>
+        <p>Bugis, sandi rahasia</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu malesung" href="/malesung/" data-cari="aksara malesung minahasa, sulawesi utara minahasa malesung">
+        <span class="aks" lang="tnt-Qaaa" aria-hidden="true"></span>
+        <h3>Aksara Malesung</h3>
+        <p>Minahasa, Sulawesi Utara</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu bonda" href="/bonda/" data-cari="aksara bonda suwawa, gorontalo suwawa bonda">
+        <span class="aks" lang="swu-Qaaa" aria-hidden="true"> </span>
+        <h3>Aksara Bonda</h3>
+        <p>Suwawa, Gorontalo</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu ciacia" href="/cia-cia/" data-cari="hangeul cia-cia buton, sulawesi tenggara (hangeul) cia-cia hangeul hangul korea baubau ciacia">
+        <span class="aks" lang="cia-Hang" aria-hidden="true">찌아-찌아</span>
+        <h3>Hangeul Cia-Cia</h3>
+        <p>Buton, Sulawesi Tenggara (Hangeul)</p>
+      </a>
+    </div>
+  </section>
+  <section class="wilayah" id="nusa-tenggara" aria-labelledby="nusa-tenggara-judul">
+    <h2 id="nusa-tenggara-judul">Nusa Tenggara <small>3</small></h2>
+    <div class="daftar">
+      <a class="kartu sumbawa" href="/sumbawa/" data-cari="satera jontal sumbawa, ntb satera jontal samawa nusa tenggara barat sumbawa">
+        <span class="aks" lang="smw-Bugi" aria-hidden="true">ᨔᨈᨙᨑ ᨍᨚᨊᨛᨈᨒᨛ</span>
+        <h3>Satera Jontal</h3>
+        <p>Sumbawa, NTB</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu bima" href="/bima/" data-cari="aksara bima bima (mbojo), ntb mbojo nusa tenggara barat bima">
+        <span class="aks" lang="bhp-Bugi" aria-hidden="true">ᨕᨀᨛᨔᨑ ᨅᨗᨆ</span>
+        <h3>Aksara Bima</h3>
+        <p>Bima (Mbojo), NTB</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu lota" href="/lota/" data-cari="aksara lota ende, flores, ntt flores nusa tenggara timur lota">
+        <span class="aks" lang="end-Bugi" aria-hidden="true">ᨒᨚᨈ ᨕᨙᨋᨙ</span>
+        <h3>Aksara Lota</h3>
+        <p>Ende, Flores, NTT</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="wilayah" id="maluku" aria-labelledby="maluku-judul">
+    <h2 id="maluku-judul">Maluku <small>1</small></h2>
+    <div class="daftar">
+      <a class="kartu alifuru" href="/alifuru/" data-cari="aksara alifuru seram, maluku maluku tengah alifuru">
+        <span class="aks" lang="id-Qaaa" aria-hidden="true"></span>
+        <h3>Aksara Alifuru</h3>
+        <p>Seram, Maluku</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="wilayah" id="kuno" aria-labelledby="kuno-judul">
+    <h2 id="kuno-judul">Aksara kuno dan lintas daerah <small>3</small></h2>
+    <div class="daftar">
+      <a class="kartu pallawa" href="/pallawa/" data-cari="aksara pallawa prasasti kutai dan tarumanagara yupa kalimantan timur jawa barat pallawa">
+        <span class="aks" lang="sa-Kawi" aria-hidden="true">𑼄𑼒𑽂𑼱𑼬 𑼦𑼭𑽂𑼭𑼮</span>
+        <h3>Aksara Pallawa</h3>
+        <p>Prasasti Kutai dan Tarumanagara</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu kawi" href="/kawi/" data-cari="aksara kawi jawa kuno, prasasti dan naskah  kawi">
+        <span class="aks" lang="kaw-Kawi" aria-hidden="true">𑼒𑼮𑼶</span>
+        <h3>Aksara Kawi</h3>
+        <p>Jawa Kuno, prasasti dan naskah</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+      <a class="kartu jawi" href="/jawi/" data-cari="huruf jawi melayu, seluruh nusantara arab melayu jawi">
+        <span class="aks" lang="ms-Arab" aria-hidden="true">جاوي</span>
+        <h3>Huruf Jawi</h3>
+        <p>Melayu, seluruh Nusantara</p>
+        <span class="tanda-tanda"><span class="tanda">Belajar</span></span>
+      </a>
+    </div>
+  </section>
+  <details class="penjelasan">
+    <summary><h2>Penjelasan tiap aksara</h2></summary>
+    <dl>
+      <dt><a href="/gayo/">Aksara Gayo</a></dt>
+      <dd>Rasi Gayo, aksara bahasa Gayo dari dataran tinggi Aceh: Takengon, Bener Meriah, dan Gayo Lues. Alfabet dengan sembilan huruf vokal yang diperkenalkan pada 2017 dan belum ada di Unicode, jadi ditampilkan dengan font Lut Tawar buatan sendiri, lengkap dengan huruf sengau ng dan ny, kata-kata Gayo, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/batak/">Surat Batak</a></dt>
+      <dd>Alih aksara Latin ke surat Batak dan sebaliknya untuk Toba, Karo, Simalungun, Angkola-Mandailing, dan Pakpak, lengkap dengan umpasa, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/minang/">Aksara Minangkabau</a></dt>
+      <dd>Alih aksara Latin ke aksara Minangkabau versi tabel Tambo Alam. Aksara ini belum ada di Unicode dan belum lengkap: ca, ja, nya, dan ya ditulis Latin dalam kotak. Lengkap dengan pepatah Minang, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/incung/">Aksara Incung</a></dt>
+      <dd>Aksara Kerinci dari dataran tinggi Jambi, ditulis miring. Belum ada di Unicode, jadi ditulis dengan kode Rejang dan ditampilkan dengan font Tanjung Tanah, turunan font Incoung karya Ridwan Maulana, lengkap dengan huruf gugus, kata-kata Kerinci, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/rejang/">Aksara Rejang</a></dt>
+      <dd>Alih aksara Latin ke aksara Rejang (Ka Ga Nga) dan sebaliknya, lengkap dengan tanda vokal, tanda akhir, virama, huruf ngimbang, semboyan, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/lampung/">Aksara Lampung</a></dt>
+      <dd>Had Lampung, aksara orang Lampung di Sumatra bagian selatan dan turunan aksara Kawi: 19 huruf induk, anak huruf, dan nengen, mengikuti bentuk baku 1985 yang diajarkan di sekolah. Belum ada di Unicode, jadi ditampilkan dengan font Pesagi, turunan font Lampung karya Ridwan Maulana, lengkap dengan kata-kata Lampung, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/sunda/">Aksara Sunda</a></dt>
+      <dd>Alih aksara Latin ke aksara Sunda dan sebaliknya, pembuat gambar untuk media sosial, dokumen, font Sunda Pasangan, dan keyboard Keyman.</dd>
+      <dt><a href="/sunda-kuno/">Aksara Sunda Kuno</a></dt>
+      <dd>Aksara naskah lontar dan prasasti Kerajaan Sunda, seperti Prasasti Batutulis, Prasasti Kawali, dan Siksa Kandang Karesian. Ditulis dengan kode Unicode Sunda dan ditampilkan dengan font Pakuan buatan sendiri yang miring dan bersudut seperti di naskah, lengkap dengan n akhir, k akhir, tra, ro, angka Sunda Kuno, kutipan naskah, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/jawa/">Aksara Jawa</a></dt>
+      <dd>Alih aksara Latin ke aksara Jawa (hanacaraka) dan sebaliknya, lengkap dengan pasangan, murda, dan swara, plus pembuat gambar dan dokumen.</dd>
+      <dt><a href="/bali/">Aksara Bali</a></dt>
+      <dd>Alih aksara Latin ke aksara Bali dan sebaliknya, lengkap dengan gantungan dan huruf Kawi, ungkapan Bali, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/kanayatn/">Aksara Kanayatn</a></dt>
+      <dd>Aksara alfabet Dayak Kanayatn dari Kalimantan Barat, satu huruf untuk satu bunyi. Belum ada di Unicode, jadi ditampilkan dengan font Adil Talino buatan sendiri, lengkap dengan huruf ng, huruf gabungan tn, angka Kanayatn, kata-kata Kanayatn, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/iban/">Aksara Iban</a></dt>
+      <dd>Aksara Dunging atau Urup Iban, aksara bahasa Iban dari Sarawak yang diciptakan Dunging anak Gunggu pada 1947: 16 konsonan serta simbol vokal dan rima, 59 simbol semuanya. Belum ada di Unicode, jadi ditampilkan dengan font Batang Ai buatan sendiri, lengkap dengan kata-kata Iban, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/lontara/">Aksara Lontara</a></dt>
+      <dd>Alih aksara Latin ke aksara Lontara dan sebaliknya untuk bahasa Bugis dan Makassar, lengkap dengan huruf ngka, mpa, nra, nca, pappaseng, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/burung/">Aksara Burung</a></dt>
+      <dd>Alih aksara Latin ke aksara Burung (jangang-jangang, aksara Makassar lama) dan sebaliknya, lengkap dengan tanda vokal, tanda angka, ungkapan Makassar, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/bilang/">Lontara Bilang-bilang</a></dt>
+      <dd>Sandi aksara Bugis yang hurufnya diambil dari angka Arab menurut nilai abjad, dipakai dalam sastra dan catatan rahasia. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Elong Maliung, turunan font Bilangbilang karya Ridwan Maulana, lengkap dengan tanda vokal, huruf sengau, pappaseng Bugis, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/malesung/">Aksara Malesung</a></dt>
+      <dd>Aksara Malesung dari tanah Minahasa, Sulawesi Utara, yang dikenal kembali lewat buku H. M. Taulu (1980). Pilih sistem Niawesang, Ruangapulu, atau suku kata Abadaga. Belum ada di Unicode, jadi ditampilkan dengan font Pinawetengan buatan sendiri, lengkap dengan kata-kata Minahasa, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/bonda/">Aksara Bonda</a></dt>
+      <dd>Aksara Bonda atau aksara Suwawa dari Suwawa, Gorontalo: lima vokal dan lima belas konsonan bergaris bersudut seperti sandi kotak, sebagian bertitik, mengikuti catatan Bapak Tajabu (1997). Belum ada di Unicode, jadi ditampilkan dengan font Lombongo buatan sendiri, lengkap dengan kata-kata Gorontalo, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/cia-cia/">Hangeul Cia-Cia</a></dt>
+      <dd>Bahasa Cia-Cia dari Baubau, Buton, yang sejak 2009 diajarkan di sekolah dengan Hangeul, aksara Korea. Ejaannya mengikuti buku Bahasa Cia-Cia 1: huruf tegang untuk p t k c, huruf kuno ㅸ untuk w, dan l ganda, lengkap dengan kata-kata Buton, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/sumbawa/">Satera Jontal</a></dt>
+      <dd>Aksara bahasa Sumbawa dari Tana Samawa, Pulau Sumbawa bagian barat, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Lawas, turunan font SateraJontal 2 karya Ridwan Maulana, lengkap dengan tanda vokal, tanda pemati, huruf serapan, ragam Ano Rawi dan Ano Siyop, kata-kata Sumbawa, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/bima/">Aksara Bima</a></dt>
+      <dd>Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai, turunan font Bima Baru karya Ridwan Maulana, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/lota/">Aksara Lota</a></dt>
+      <dd>Aksara bahasa Ende dari pesisir Flores, Nusa Tenggara Timur. <i>Lota</i> berarti daun lontar. Kerabat aksara Lontara yang belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Kelimutu, turunan font LotaEnde karya Ridwan Maulana, lengkap dengan tanda vokal, tanda pemati, huruf gugus sengau, huruf khusus bahasa Ende, kata-kata Ende, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/alifuru/">Aksara Alifuru</a></dt>
+      <dd>Aksara dari Maluku yang hurufnya diambil dari ragam hias orang Alifuru di Pulau Seram: 21 huruf dan angka 0 sampai 10. Aksara kreasi modern yang belum ada di Unicode, jadi ditampilkan dengan font Nunusaku buatan sendiri, lengkap dengan pembuat gambar dan dokumen.</dd>
+      <dt><a href="/pallawa/">Aksara Pallawa</a></dt>
+      <dd>Aksara prasasti tertua di Nusantara: Yupa Kutai dan prasasti Tarumanagara. Aksara ini belum ada di Unicode, jadi ditulis dengan kode Kawi dan ditampilkan dengan font Yupa buatan sendiri. Ejaan Sanskerta, kutipan prasasti, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/kawi/">Aksara Kawi</a></dt>
+      <dd>Aksara prasasti dan lontar Jawa Kuno. Alih aksara dengan ejaan ilmiah, kutipan kakawin, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/jawi/">Huruf Jawi</a></dt>
+      <dd>Alih aksara Latin ke huruf Jawi (Arab-Melayu) untuk bahasa Melayu dan Indonesia, ditulis dari kanan ke kiri dengan ejaan baku, lengkap dengan peribahasa Melayu, Gurindam Dua Belas, pembuat gambar, dan dokumen.</dd>
+    </dl>
+  </details>
   <section class="tentang" aria-labelledby="tentang-judul">
     <h2 id="tentang-judul">Tentang alih aksara Nusantara</h2>
     <p>Alih aksara adalah mengubah tulisan dari satu sistem huruf ke sistem lain, misalnya dari huruf Latin ke aksara Jawa atau aksara Sunda. Di aksara.terus.in kamu cukup mengetik dalam huruf Latin, lalu aksaranya langsung muncul lengkap dengan pasangan, tanda vokal, dan tanda baca, sesuai aturan tiap aksara. Tulisan aksara juga bisa diubah kembali ke Latin.</p>
@@ -947,16 +1063,42 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
 <script>
 {
   // Nama aksara bergiliran setiap beberapa detik; berhenti saat disorot atau difokus, dan tidak berjalan sendiri bila pengunjung mematikan animasi
-  const butir = [...document.querySelectorAll('.butir')], titik = [...document.querySelectorAll('.titik button')];
+  const butir = [...document.querySelectorAll('.butir')], urutan = document.getElementById('urutan');
   let kini = 0, jeda = false;
-  const tampil = n => { kini = n; butir.forEach((b, k) => b.classList.toggle('aktif', k === n)); titik.forEach((t, k) => t.setAttribute('aria-pressed', k === n)); };
-  titik.forEach((t, k) => t.addEventListener('click', () => tampil(k)));
+  const tampil = n => { kini = (n + butir.length) % butir.length; butir.forEach((b, k) => b.classList.toggle('aktif', k === kini)); urutan.textContent = `${kini + 1} / ${butir.length}`; document.querySelector('.kendali').style.setProperty('--aksen', getComputedStyle(butir[kini]).getPropertyValue('--aksen')); };
+  document.getElementById('sebelum').addEventListener('click', () => tampil(kini - 1));
+  document.getElementById('sesudah').addEventListener('click', () => tampil(kini + 1));
   const putar = document.querySelector('.putar');
   ['mouseenter', 'focusin'].forEach(e => putar.addEventListener(e, () => { jeda = true; }));
   ['mouseleave', 'focusout'].forEach(e => putar.addEventListener(e, () => { jeda = false; }));
   tampil(Math.floor(Math.random() * butir.length));
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
-    setInterval(() => { if (!jeda && !document.hidden) tampil((kini + 1) % butir.length); }, 2800);
+    setInterval(() => { if (!jeda && !document.hidden) tampil(kini + 1); }, 2800);
+}
+{
+  // Cari: saring kartu menurut nama, suku, atau daerah; wilayah tanpa hasil disembunyikan
+  const cari = document.getElementById('cari'), kosong = document.getElementById('kosong');
+  const bersih = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').trim();
+  const saring = () => {
+    const kata = bersih(cari.value).split(/\s+/).filter(Boolean); let ada = 0;
+    document.querySelectorAll('.wilayah').forEach(w => {
+      let n = 0;
+      w.querySelectorAll('.kartu').forEach(k => { const ok = kata.every(x => bersih(k.dataset.cari).includes(x)); k.hidden = !ok; n += ok; });
+      w.hidden = !n; ada += n; w.querySelector('h2 small').textContent = n;
+    });
+    kosong.hidden = !!ada;
+    document.querySelector('.lompat').hidden = kata.length > 0;
+  };
+  cari.addEventListener('input', saring);
+  cari.addEventListener('keydown', e => { if (e.key === 'Enter') { const k = document.querySelector('.kartu:not([hidden])'); if (k) location.href = k.href; } });
+}
+{
+  // Contoh aksara yang lebih lebar dari kartu diperkecil agar muat
+  const pas = () => document.querySelectorAll('.kartu .aks').forEach(a => {
+    a.style.fontSize = ''; const w = a.scrollWidth, c = a.clientWidth;
+    if (w > c + 1) a.style.fontSize = parseFloat(getComputedStyle(a).fontSize) * c / w + 'px';
+  });
+  document.fonts.ready.then(pas); addEventListener('resize', pas);
 }
 </script>
 <a class="traktir" href="https://saweria.co/terusin" target="_blank" rel="noopener" aria-label="Jika tool ini bermanfaat, silakan donasi seikhlasnya di Saweria (tab baru)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg><span>Jika tool ini bermanfaat,<br>silakan donasi seikhlasnya.</span></a>
