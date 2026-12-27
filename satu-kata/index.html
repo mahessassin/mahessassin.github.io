@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satu Kata, 25 Aksara: Tulis Namamu dalam Semua Aksara Nusantara</title>
+<meta name="description" content="Ketik nama atau kata sekali, lalu lihat tulisannya dalam 25 aksara Nusantara sekaligus: Sunda, Jawa, Bali, Batak, Lontara, Jawi, Lampung, Gayo, Hangeul Cia-Cia, dan lainnya. Simpan sebagai gambar dan bagikan.">
+<meta name="author" content="Mahesa Muhammad Elba">
+<meta name="theme-color" content="#efeae1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1814" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://aksara.terus.in/satu-kata/">
+<link rel="icon" type="image/png" sizes="32x32" href="/ikon/favicon-32.png">
+<link rel="apple-touch-icon" href="/ikon/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aksara.terus.in">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Satu Kata, 25 Aksara">
+<meta property="og:description" content="Tulis namamu sekali, lihat hasilnya dalam 25 aksara Nusantara. Simpan sebagai gambar dan bagikan.">
+<meta property="og:url" content="https://aksara.terus.in/satu-kata/">
+<meta property="og:image" content="https://aksara.terus.in/og.png?v=28">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aksara Nusantara: nama dua puluh lima aksara ditulis dalam aksaranya masing-masing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Satu Kata, 25 Aksara">
+<meta name="twitter:description" content="Tulis namamu sekali, lihat hasilnya dalam 25 aksara Nusantara.">
+<meta name="twitter:image" content="https://aksara.terus.in/og.png?v=28">
+<style>
+@font-face{font-family:'Sunda Pasangan';src:url('/sunda/fonts/SundaPasanganVariable.woff2?v=fe846cd6') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B80-1BBF,U+1CC0-1CC7}
+:root{color-scheme:light dark;
+ --hero:light-dark(#efeae1,#1b1814);--aksen:light-dark(#5b4a36,#d9c6a8);--aksen-ink:light-dark(#ffffff,#1b1814);
+ --bg:light-dark(#f7f5f0,#12110e);--card:light-dark(#fdfcf9,#1c1a16);--ink:light-dark(#2a2620,#ece7df);
+ --soft:light-dark(#736c62,#b0a89c);--line:light-dark(#e5dfd4,#353029);--hover:light-dark(#f1ece3,#25221d);
+ --serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+.aks{font-family:'Sunda Pasangan','Noto Sans Sundanese',sans-serif}
+@font-face{font-family:'Aksara Jawa';src:url('/jawa/fonts/NotoSansJavanese-Regular.woff2?v=613c4194') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A980-A9DF}
+@font-face{font-family:'Aksara Kawi';src:url('/kawi/fonts/NotoSansKawi-VF.woff2?v=91982e58') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11F00-11F5F}
+.aks[lang="jv-Java"]{font-family:'Aksara Jawa','Noto Sans Javanese',sans-serif}
+.aks[lang="kaw-Kawi"]{font-family:'Aksara Kawi','Noto Sans Kawi',sans-serif}
+@font-face{font-family:'Aksara Bali';src:url('/bali/fonts/NotoSansBalinese-VF.woff2?v=2ae102ef') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B00-1B7F}
+.aks[lang="ban-Bali"]{font-family:'Aksara Bali','Noto Sans Balinese',sans-serif}
+@font-face{font-family:'Aksara Batak';src:url('/batak/fonts/NotoSansBatak-Regular.woff2?v=04d9a1c6') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1BC0-1BFF}
+.aks[lang="bbc-Batk"]{font-family:'Aksara Batak','Noto Sans Batak',sans-serif}
+@font-face{font-family:'Aksara Rejang';src:url('/rejang/fonts/NotoSansRejang-Regular.woff2?v=6f619d84') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+A930-A95F}
+.aks[lang="rej-Rjng"]{font-family:'Aksara Rejang','Noto Sans Rejang',sans-serif}
+@font-face{font-family:'Aksara Lontara';src:url('/lontara/fonts/NotoSansBuginese-Regular.woff2?v=5d66b86c') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1A00-1A1F}
+.aks[lang="bug-Bugi"]{font-family:'Aksara Lontara','Noto Sans Buginese',sans-serif}
+@font-face{font-family:'Aksara Burung';src:url('/burung/fonts/NotoSerifMakasar-Regular.woff2?v=9a7c1b38') format('woff2');font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+11EE0-11EFF}
+.aks[lang="mak-Maka"]{font-family:'Aksara Burung','Noto Serif Makasar',serif}
+@font-face{font-family:'Aksara Minang';src:url('/minang/fonts/TamboAlam-Regular.woff2?v=e3d117be') format('woff2');font-display:swap;unicode-range:U+E000-E01F}
+@font-face{font-family:'Aksara Jawi';src:url('/jawi/fonts/NotoNaskhArabic-VF.woff2?v=9a49c972') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C-200F,U+25CC,U+0600-06FF,U+0750-077F,U+FD3E-FD3F}
+.aks[lang="min"]{font-family:'Aksara Minang',sans-serif}
+@font-face{font-family:'Aksara Incung';src:url('/incung/fonts/TanjungTanah-Regular.woff2?v=6359c03b') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+25CC,U+A930-A949,U+A94B,U+A94F,U+A952-A953}
+.aks[lang="kvr-Rjng"]{font-family:'Aksara Incung',sans-serif}
+@font-face{font-family:'Aksara Bima';src:url('/bima/fonts/SangajiKai-Regular.woff2?v=eda20fd1') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE01}
+.aks[lang="bhp-Bugi"]{font-family:'Aksara Bima',sans-serif}
+@font-face{font-family:'Aksara Kanayatn';src:url('/kanayatn/fonts/AdilTalino-Regular.woff2?v=ee3c4efd') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E100-E12F}
+.aks[lang="knx"]{font-family:'Aksara Kanayatn',sans-serif}
+@font-face{font-family:'Aksara Bilang';src:url('/bilang/fonts/ElongMaliung-Regular.woff2?v=db82ff45') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A15,U+1A17-1A1B,U+1A1E-1A1F}
+.aks[lang="bug-x-bilang"]{font-family:'Aksara Bilang',sans-serif}
+@font-face{font-family:'Aksara Sumbawa';src:url('/sumbawa/fonts/Lawas-Regular.woff2?v=63a36f79') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE02}
+.aks[lang="smw-Bugi"]{font-family:'Aksara Sumbawa',sans-serif}
+@font-face{font-family:'Aksara Sunda Kuno';src:url('/sunda-kuno/fonts/Pakuan-Regular.woff2?v=8ea86dd0') format('woff2');font-weight:400 700;font-display:swap;size-adjust:130%;unicode-range:U+25CC,U+1B80-1BBF,U+1CC0-1CC7,U+11F48-11F4A,U+FE00-FE01}
+.aks[lang="osn-Sund"]{font-family:'Aksara Sunda Kuno',sans-serif}
+@font-face{font-family:'Aksara Lota';src:url('/lota/fonts/Kelimutu-Regular.woff2?v=751eeed6') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+FE00}
+.aks[lang="end-Bugi"]{font-family:'Aksara Lota',sans-serif}
+@font-face{font-family:'Aksara Gayo';src:url('/gayo/fonts/LutTawar-Regular.woff2?v=9502e473') format('woff2');font-weight:400 700;font-display:swap;size-adjust:145%;unicode-range:U+E140-E15F}
+.aks[lang="gay"]{font-family:'Aksara Gayo',sans-serif}
+@font-face{font-family:'Aksara Pallawa';src:url('/pallawa/fonts/Yupa-Regular.woff2?v=af4729ca') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+25CC,U+11F00-11F44}
+.aks[lang="sa-Kawi"]{font-family:'Aksara Pallawa',sans-serif}
+.aks[lang="ms-Arab"]{font-family:'Aksara Jawi','Noto Naskh Arabic',serif;direction:rtl;unicode-bidi:isolate;text-align:left}
+/* Warna aksen tiap aksara, sama dengan situsnya masing-masing */
+.sunda{--aksen:light-dark(#4d7c5f,#a3cdb0)}
+.jawa{--aksen:light-dark(#8b5a2b,#e0b787)}
+.kawi{--aksen:light-dark(#a24e2a,#eaa27c)}
+.bali{--aksen:light-dark(#3d4e8e,#aab6ec)}
+.batak{--aksen:light-dark(#a3242c,#f0959a)}
+.rejang{--aksen:light-dark(#1d6a72,#8fd0d6)}
+.lontara{--aksen:light-dark(#7a2e5e,#e3a3cc)}
+.burung{--aksen:light-dark(#8a6410,#e6c46a)}
+.jawi{--aksen:light-dark(#5b6b1e,#c5d17c)}
+.minang{--aksen:light-dark(#a3241c,#f08a6a)}
+.pallawa{--aksen:light-dark(#5b3f8c,#c4aef0)}
+.incung{--aksen:light-dark(#a8530f,#f2a865)}
+.bima{--aksen:light-dark(#1f5f8b,#8fc3ea)}
+.kanayatn{--aksen:light-dark(#1e7046,#86d4a6)}
+.bilang{--aksen:light-dark(#3f4c5a,#b8c6d4)}
+.sumbawa{--aksen:light-dark(#9e2b4b,#f39ab3)}
+.sundakuno{--aksen:light-dark(#4a6273,#a8c2d2)}
+.lota{--aksen:light-dark(#7b3a2a,#e7a48f)}
+.gayo{--aksen:light-dark(#a8381c,#f2a080)}
+@font-face{font-family:'Aksara Alifuru';src:url('/alifuru/fonts/Nunusaku-Regular.woff2?v=22626dde') format('woff2');font-weight:400 700;font-display:swap;size-adjust:130%;unicode-range:U+E180-E1AA}
+.aks[lang="id-Qaaa"]{font-family:'Aksara Alifuru',sans-serif}
+.alifuru{--aksen:light-dark(#0c6a70,#6fcfc8)}
+@font-face{font-family:'Aksara Iban';src:url('/iban/fonts/BatangAi-Regular.woff2?v=f4e2b4d9') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E1C0-E1FA}
+.aks[lang="iba-Qaaa"]{font-family:'Aksara Iban',sans-serif}
+.iban{--aksen:light-dark(#9b2c1f,#f19a7e)}
+@font-face{font-family:'Aksara Lampung';src:url('/lampung/fonts/Pesagi-Regular.woff2?v=f8026c8c') format('woff2');font-weight:400 700;font-display:swap;size-adjust:115%;unicode-range:U+E200-E234}
+.aks[lang="ljp-Qaaa"]{font-family:'Aksara Lampung',sans-serif}
+.lampung{--aksen:light-dark(#8a5a00,#e9b949)}
+@font-face{font-family:'Aksara Malesung';src:url('/malesung/fonts/Pinawetengan-Regular.woff2?v=bb590d6c') format('woff2');font-weight:400 700;font-display:swap;size-adjust:145%;unicode-range:U+E240-E2AF}
+.aks[lang="tnt-Qaaa"]{font-family:'Aksara Malesung',sans-serif}
+.malesung{--aksen:light-dark(#2f6b55,#8ccfb2)}
+@font-face{font-family:'Aksara Bonda';src:url('/bonda/fonts/Lombongo-Regular.woff2?v=941ca106') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E2B0-E2CF}
+.aks[lang="swu-Qaaa"]{font-family:'Aksara Bonda',sans-serif}
+.bonda{--aksen:light-dark(#7b3f6e,#e3a6d4)}
+@font-face{font-family:'Aksara Cia-Cia';src:url('/cia-cia/fonts/NotoSansKR-CiaCia-Regular.woff2?v=82a56261') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3}
+.aks[lang="cia-Hang"]{font-family:'Aksara Cia-Cia',sans-serif;word-break:keep-all}
+.ciacia{--aksen:light-dark(#2d5aa8,#a9c2f2)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
+header{background:var(--hero);padding:clamp(28px,5vw,48px) 0 clamp(80px,10vw,112px)}
+.pulang{display:inline-flex;align-items:center;gap:6px;color:var(--soft);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.pulang:hover,.pulang:focus-visible{color:var(--ink)}
+h1{font:400 clamp(42px,7vw,72px)/1.02 var(--serif);margin:clamp(28px,5vw,44px) 0 0;letter-spacing:-.01em}
+h1 i{color:var(--aksen)}
+.lead{max-width:52ch;margin:18px 0 0;font-size:17px;color:var(--soft)}
+main{flex:1;margin-top:clamp(-64px,-7vw,-48px)}
+.alat{position:sticky;top:0;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px;box-shadow:0 30px 60px -30px #2a241c40,0 2px 6px -2px #2a241c14;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.alat.lekat{border-radius:0 0 20px 20px}
+.ketik{flex:1 1 320px;display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:0 6px 0 18px;background:var(--bg)}
+.ketik:focus-within{border-color:var(--aksen)}
+.ketik input{flex:1;min-width:0;height:48px;border:0;background:none;color:var(--ink);font:500 18px var(--sans);outline:none}
+.ketik input::-webkit-search-cancel-button{cursor:pointer}
+button,.tombol{font:600 14px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+button:hover,.tombol:hover{border-color:var(--aksen);color:var(--aksen)}
+button:focus-visible,.tombol:focus-visible{outline:2px solid var(--aksen);outline-offset:2px}
+button.utama{background:var(--aksen);border-color:var(--aksen);color:var(--aksen-ink)}
+button.utama:hover{color:var(--aksen-ink);filter:brightness(1.08)}
+.ketik button{min-height:36px;width:36px;padding:0;justify-content:center;font:500 18px var(--serif)}
+.pilih{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--soft);cursor:pointer;min-height:40px}
+.pilih input{width:18px;height:18px;accent-color:var(--aksen);margin:0}
+.aksi{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.cat{margin:14px 4px 0;color:var(--soft);font-size:14px;max-width:80ch}
+.cat b{color:var(--ink);font-weight:600}
+.wilayah{margin-top:clamp(32px,5vw,48px)}
+.wilayah h2{font:500 28px/1.15 var(--serif);margin:0 0 14px}
+.daftar{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+@media (max-width:520px){.daftar{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kartu{padding:12px 12px 8px}.kartu .aks{font-size:28px;min-height:56px}.kartu h3{font-size:17px}.kartu p{font-size:12px}.kartu .tindak{margin:6px -6px 0}.kartu .tindak button,.kartu .tindak a{padding:0 6px}.panjang{display:none}}
+.kartu{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 12px;min-width:0}
+.kartu .aks{min-height:64px;display:flex;align-items:center;font-size:34px;line-height:1.5;color:var(--aksen);overflow-wrap:anywhere;padding:4px 0}
+.kartu .aks[lang="cia-Hang"]{word-break:keep-all;overflow-wrap:break-word}
+.kartu .aks[lang="ms-Arab"]{justify-content:flex-end;text-align:right}
+.kartu .aks:empty::before{content:'—';color:var(--line);font-family:var(--sans)}
+.kartu .kaki{margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.kartu h3{font:500 20px/1.2 var(--serif);margin:6px 0 0}
+.kartu p{margin:2px 0 0;color:var(--soft);font-size:13px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kartu .tindak{display:flex;gap:4px;margin:8px -8px 0}
+.kartu .tindak button,.kartu .tindak a{min-height:34px;padding:0 8px;font-size:13px;border:0;background:none;color:var(--aksen);border-radius:8px;gap:0}
+.kartu .tindak button:hover,.kartu .tindak a:hover{background:var(--hover);color:var(--aksen)}
+.kartu .tindak a{margin-left:auto}
+.kartu .tindak .lagi{width:34px;padding:0;justify-content:center;font-size:18px;letter-spacing:1px}
+.kartu .tindak .lagi[aria-expanded="true"]{background:var(--hover)}
+.menu{position:absolute;z-index:30;width:min(300px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 20px 50px -12px #0005}
+.menu button{width:100%;border:0;background:none;border-radius:8px;min-height:40px;padding:0 12px;justify-content:flex-start;font-weight:500;color:var(--ink)}
+.menu button:hover,.menu button:focus-visible{background:var(--hover);color:var(--ink);outline:none}
+.menu button small{margin-left:auto;color:var(--soft);font-weight:500;font-size:12px}
+.menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
+.menu .ket{margin:2px 12px 8px;color:var(--soft);font-size:12.5px;line-height:1.45}
+.menu .ket a{color:var(--ink);font-weight:600}
+.menu .ket.awas{color:var(--ink)}
+.menu .ket.awas::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#c2410c;margin:0 6px 1px 0}
+.tentang{margin:clamp(48px,7vw,72px) 0 0;max-width:66ch;border-top:1px solid var(--line);padding-top:20px}
+.tentang h2{font:500 26px/1.2 var(--serif);margin:0 0 6px}
+.tentang p{color:var(--soft);margin:10px 0 0;font-size:15px}
+.tentang a{color:var(--ink)}
+footer{padding:48px 0 96px;color:var(--soft);font-size:13px}
+footer a{color:inherit}
+.kabar{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:20;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;box-shadow:0 10px 30px #0004}
+a.traktir{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:10;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgb(0 0 0/.12);text-decoration:none}
+a.traktir:hover{border-color:var(--aksen);color:var(--aksen)}
+a.traktir:focus-visible{outline:2px solid var(--aksen);outline-offset:3px}
+a.traktir svg{flex:none;color:var(--aksen);width:22px;height:22px}
+a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
+@media (max-width:640px){a.traktir{width:52px;height:52px;padding:0;justify-content:center}a.traktir span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.aksi{margin-left:0;width:100%}.aksi button{flex:1;justify-content:center;padding:0 10px}.alat{position:relative}}
+@media print{a.traktir,.alat,.tindak{display:none}.wilayah{break-inside:avoid}}
+</style>
+<script src="/alat/analitik.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="pulang" href="/">← aksara.terus.in</a>
+  <h1>Satu kata, <i>25 aksara</i></h1>
+  <p class="lead">Tulis nama atau kata sekali, lalu lihat tulisannya dalam semua aksara Nusantara di situs ini. Simpan hasilnya sebagai gambar untuk dibagikan.</p>
+</div></header>
+<main><div class="wrap">
+  <div class="alat" id="alat">
+    <label class="ketik"><span class="sr" hidden>Kata atau nama</span>
+      <input type="search" id="kata" value="Nusantara" maxlength="80" placeholder="Tulis nama atau kata" aria-label="Kata atau nama yang ditulis dalam 25 aksara" autocomplete="off" spellcheck="false" enterkeyhint="done">
+      <button type="button" id="tik-e" title="Sisipkan é (e seperti pada kata sate)" aria-label="Sisipkan huruf é">é</button>
+    </label>
+    <label class="pilih" title="Dua vokal yang bertemu disambung bunyi y atau w: setiap → setiyap, keluarga → keluwarga"><input type="checkbox" id="ucapan"> Sesuai ucapan</label>
+    <div class="aksi">
+      <button type="button" id="bagikan"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg><span>Bagikan tautan</span></button>
+      <button type="button" class="utama" id="simpan"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Simpan gambar</button>
+    </div>
+  </div>
+  <p class="cat">Huruf <b>e</b> dibaca seperti pada kata <i>emas</i>. Untuk e seperti pada kata <i>sate</i>, tulis <b>é</b> (tombol é di kotak). Setiap hasil memakai aturan bawaan halaman aksaranya. Buka halaman itu untuk memilih ragam, ejaan, atau spasi.</p>
+  <div id="hasil"></div>
+  <section class="tentang">
+    <h2>Tentang halaman ini</h2>
+    <p>Setiap aksara di sini ditulis oleh mesin alih aksara yang sama dengan halaman aksaranya masing-masing, jadi hasilnya selalu sama.</p>
+    <p>Teks aksara hanya tampil benar bila perangkat penerima punya fontnya. Beberapa aksara bahkan belum ada di Unicode. Karena itu tombol utama tiap kartu menyalin <b>gambar</b>, yang bisa langsung ditempel di chat, media sosial, atau dokumen. Menu <b>⋯</b> berisi PNG transparan dan SVG kurva (huruf sudah jadi garis, tidak butuh font) untuk desain dan cetak, serta teks beserta keterangan fontnya.</p>
+    <p>Alih aksara mengikuti bunyi, bukan ejaan Latin. Nama dari bahasa asing bisa terlihat berbeda dari dugaan. Bila ada hasil yang keliru, kirim masukan lewat tombol di kiri bawah.</p>
+  </section>
+</div></main>
+<footer><div class="wrap">© 2026 Mahesa Muhammad Elba · <a href="/">aksara.terus.in</a> · <a href="https://github.com/mahessassin">GitHub</a></div></footer>
+<canvas id="kanvas" hidden></canvas>
+<script src="/gayo/transliterasi.js"></script>
+<script src="/batak/transliterasi.js"></script>
+<script src="/minang/transliterasi.js"></script>
+<script src="/incung/transliterasi.js"></script>
+<script src="/rejang/transliterasi.js"></script>
+<script src="/lampung/transliterasi.js"></script>
+<script src="/sunda/transliterasi.js"></script>
+<script src="/sunda-kuno/transliterasi.js"></script>
+<script src="/jawa/transliterasi.js"></script>
+<script src="/bali/transliterasi.js"></script>
+<script src="/kanayatn/transliterasi.js"></script>
+<script src="/iban/transliterasi.js"></script>
+<script src="/lontara/transliterasi.js"></script>
+<script src="/burung/transliterasi.js"></script>
+<script src="/bilang/transliterasi.js"></script>
+<script src="/malesung/transliterasi.js"></script>
+<script src="/bonda/transliterasi.js"></script>
+<script src="/cia-cia/transliterasi.js"></script>
+<script src="/sumbawa/transliterasi.js"></script>
+<script src="/bima/transliterasi.js"></script>
+<script src="/lota/transliterasi.js"></script>
+<script src="/alifuru/transliterasi.js"></script>
+<script src="/pallawa/transliterasi.js"></script>
+<script src="/kawi/transliterasi.js"></script>
+<script src="/jawi/transliterasi.js"></script>
+<script>
+{
+  // [kelas, jalur, modul, lang, nama, daerah, spasi bawaan halaman, warna aksen terang, keluarga font]
+  const WILAYAH = [
+    ['Sumatra', [
+      ['gayo', 'gayo', 'Gayo', 'gay', 'Aksara Gayo', 'Gayo, Aceh Tengah', true, '#a8381c', 'Aksara Gayo'],
+      ['batak', 'batak', 'Batak', 'bbc-Batk', 'Surat Batak', 'Toba, Karo, Mandailing, Simalungun, Pakpak', true, '#a3242c', 'Aksara Batak'],
+      ['minang', 'minang', 'Minang', 'min', 'Aksara Minangkabau', 'Sumatra Barat', true, '#a3241c', 'Aksara Minang'],
+      ['incung', 'incung', 'Incung', 'kvr-Rjng', 'Aksara Incung', 'Kerinci, Jambi', true, '#a8530f', 'Aksara Incung'],
+      ['rejang', 'rejang', 'Rejang', 'rej-Rjng', 'Aksara Rejang', 'Rejang, Bengkulu', true, '#1d6a72', 'Aksara Rejang'],
+      ['lampung', 'lampung', 'Lampung', 'ljp-Qaaa', 'Aksara Lampung', 'Lampung', true, '#8a5a00', 'Aksara Lampung']]],
+    ['Jawa dan Bali', [
+      ['sunda', 'sunda', 'Sunda', 'su-Sund', 'Aksara Sunda', 'Jawa Barat dan Banten', true, '#4d7c5f', 'Sunda Pasangan'],
+      ['sundakuno', 'sunda-kuno', 'SundaKuno', 'osn-Sund', 'Aksara Sunda Kuno', 'Naskah Sunda lama', true, '#4a6273', 'Aksara Sunda Kuno'],
+      ['jawa', 'jawa', 'Jawa', 'jv-Java', 'Aksara Jawa', 'Jawa Tengah, Yogyakarta, Jawa Timur', false, '#8b5a2b', 'Aksara Jawa'],
+      ['bali', 'bali', 'Bali', 'ban-Bali', 'Aksara Bali', 'Bali dan Lombok', false, '#3d4e8e', 'Aksara Bali']]],
+    ['Kalimantan', [
+      ['kanayatn', 'kanayatn', 'Kanayatn', 'knx', 'Aksara Kanayatn', 'Dayak Kanayatn, Kalimantan Barat', true, '#1e7046', 'Aksara Kanayatn'],
+      ['iban', 'iban', 'Iban', 'iba-Qaaa', 'Aksara Iban', 'Iban, Kalimantan Barat', true, '#9b2c1f', 'Aksara Iban']]],
+    ['Sulawesi', [
+      ['lontara', 'lontara', 'Lontara', 'bug-Bugi', 'Aksara Lontara', 'Bugis dan Makassar', true, '#7a2e5e', 'Aksara Lontara'],
+      ['burung', 'burung', 'Burung', 'mak-Maka', 'Aksara Burung', 'Makassar', true, '#8a6410', 'Aksara Burung'],
+      ['bilang', 'bilang', 'Bilang', 'bug-x-bilang', 'Lontara Bilang-bilang', 'Bugis, sandi rahasia', false, '#3f4c5a', 'Aksara Bilang'],
+      ['malesung', 'malesung', 'Malesung', 'tnt-Qaaa', 'Aksara Malesung', 'Minahasa, Sulawesi Utara', true, '#2f6b55', 'Aksara Malesung'],
+      ['bonda', 'bonda', 'Bonda', 'swu-Qaaa', 'Aksara Bonda', 'Suwawa, Gorontalo', true, '#7b3f6e', 'Aksara Bonda'],
+      ['ciacia', 'cia-cia', 'CiaCia', 'cia-Hang', 'Hangeul Cia-Cia', 'Buton, Sulawesi Tenggara', true, '#2d5aa8', 'Aksara Cia-Cia']]],
+    ['Nusa Tenggara', [
+      ['sumbawa', 'sumbawa', 'Sumbawa', 'smw-Bugi', 'Satera Jontal', 'Sumbawa, NTB', true, '#9e2b4b', 'Aksara Sumbawa'],
+      ['bima', 'bima', 'Bima', 'bhp-Bugi', 'Aksara Bima', 'Bima (Mbojo), NTB', true, '#1f5f8b', 'Aksara Bima'],
+      ['lota', 'lota', 'Lota', 'end-Bugi', 'Aksara Lota', 'Ende, Flores, NTT', true, '#7b3a2a', 'Aksara Lota']]],
+    ['Maluku', [
+      ['alifuru', 'alifuru', 'Alifuru', 'id-Qaaa', 'Aksara Alifuru', 'Seram, Maluku', true, '#0c6a70', 'Aksara Alifuru']]],
+    ['Aksara kuno dan lintas daerah', [
+      ['pallawa', 'pallawa', 'Pallawa', 'sa-Kawi', 'Aksara Pallawa', 'Prasasti Kutai dan Tarumanagara', false, '#5b3f8c', 'Aksara Pallawa'],
+      ['kawi', 'kawi', 'Kawi', 'kaw-Kawi', 'Aksara Kawi', 'Jawa Kuno, prasasti dan naskah', false, '#a24e2a', 'Aksara Kawi'],
+      ['jawi', 'jawi', 'Jawi', 'ms-Arab', 'Huruf Jawi', 'Melayu, seluruh Nusantara', true, '#5b6b1e', 'Aksara Jawi']]]
+  ];
+  const SEMUA = WILAYAH.flatMap(([, d]) => d.map(([k, p, m, lang, nama, daerah, spasi, warna, font]) => ({ k, p, m, lang, nama, daerah, spasi, warna, font })));
+  // Bagaimana teks aksara tampil di perangkat orang lain: umum = hampir semua perangkat; unicode = perlu font aksara itu;
+  // pinjam = memakai kode aksara lain di Unicode (tanpa font tampil sebagai aksara induk); pua = belum ada di Unicode
+  const TAMPIL = {
+    jawi: ['umum'], ciacia: ['umum'],
+    sunda: ['unicode', 'Sunda Pasangan'], jawa: ['unicode', 'Noto Sans Javanese'], bali: ['unicode', 'Noto Sans Balinese'],
+    batak: ['unicode', 'Noto Sans Batak'], rejang: ['unicode', 'Noto Sans Rejang'], lontara: ['unicode', 'Noto Sans Buginese'],
+    burung: ['unicode', 'Noto Serif Makasar'], kawi: ['unicode', 'Noto Sans Kawi'],
+    incung: ['pinjam', 'Tanjung Tanah', 'aksara Rejang'], sundakuno: ['pinjam', 'Pakuan', 'aksara Sunda baku'],
+    pallawa: ['pinjam', 'Yupa', 'aksara Kawi'], bilang: ['pinjam', 'Elong Maliung', 'Lontara biasa'],
+    sumbawa: ['pinjam', 'Lawas', 'Lontara'], bima: ['pinjam', 'Sangaji Kai', 'Lontara'], lota: ['pinjam', 'Kelimutu', 'Lontara'],
+    gayo: ['pua', 'Lut Tawar'], minang: ['pua', 'Tambo Alam'], lampung: ['pua', 'Pesagi'], kanayatn: ['pua', 'Adil Talino'],
+    iban: ['pua', 'Batang Ai'], malesung: ['pua', 'Pinawetengan'], bonda: ['pua', 'Lombongo'], alifuru: ['pua', 'Nunusaku']
+  };
+  const SENTUH = matchMedia('(pointer: coarse)').matches;
+  const BAWAAN = 'Nusantara';
+  const $ = id => document.getElementById(id);
+  const kata = $('kata'), hasil = $('hasil'), ucapan = $('ucapan');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const lacak = (n, p) => { try { window.lacak?.(n, p); } catch (e) {} };
+
+  // Kartu per wilayah
+  hasil.innerHTML = WILAYAH.map(([judul, d]) => `<section class="wilayah"><h2>${judul}</h2><div class="daftar">${d.map(([k, p, , lang, nama, daerah]) =>
+    `<article class="kartu ${k}" data-k="${k}"><div class="aks" lang="${lang}"></div><div class="kaki"><h3>${nama}</h3><p title="${daerah}">${daerah}</p>` +
+    `<div class="tindak"><button type="button" class="gambar" aria-label="${SENTUH ? 'Bagikan' : 'Salin'} gambar ${nama}">${SENTUH ? 'Bagikan' : 'Salin<span class="panjang">&nbsp;gambar</span>'}</button>` +
+    `<button type="button" class="lagi" aria-haspopup="menu" aria-expanded="false" aria-label="Pilihan lain untuk ${nama}" title="Unduh PNG, SVG, atau salin teks">⋯</button><a class="tombol" href="/${p}/" aria-label="Buka di halaman ${nama}">Buka →</a></div></div></article>`).join('')}</div></section>`).join('');
+  const kartu = Object.fromEntries(SEMUA.map(a => [a.k, document.querySelector(`.kartu[data-k="${a.k}"]`)]));
+
+  // "Sesuai ucapan" memakai kunci bersama situs, jadi pilihannya sama dengan halaman aksara lain
+  try { ucapan.checked = localStorage.getItem('aksara-ucapan') === 'ya'; } catch (e) {}
+  const aturUcapan = () => SEMUA.forEach(a => { const M = window['Aksara' + a.m]; try { M?.aturUcapan?.(ucapan.checked); } catch (e) {} });
+
+  const teks = () => kata.value.trim() || BAWAAN;
+  const tulisSatu = (a, t) => {
+    const M = window['Aksara' + a.m];
+    if (!M) return '';
+    try { return M.alihAksara(t, a.k === 'sunda' ? { pasangan: true } : { pasangan: true, spasi: a.spasi }); } catch (e) { return ''; }
+  };
+  let hasilKini = {};
+  const tulis = () => {
+    const t = teks();
+    hasilKini = {};
+    SEMUA.forEach(a => {
+      const h = tulisSatu(a, t); hasilKini[a.k] = h;
+      const el = kartu[a.k], aks = el.querySelector('.aks');
+      aks.textContent = h;
+      el.querySelector('.tindak a').href = `/${a.p}/?teks=${encodeURIComponent(t)}`;
+    });
+    pas();
+  };
+  // Hasil pendek tampil besar; hasil panjang diperkecil sampai batas tertentu, lalu boleh turun baris
+  const pas = () => document.querySelectorAll('.kartu .aks').forEach(el => {
+    el.style.fontSize = ''; el.style.whiteSpace = 'nowrap';
+    const w = el.scrollWidth, c = el.clientWidth, f = parseFloat(getComputedStyle(el).fontSize);
+    if (w > c + 1) el.style.fontSize = Math.max(f * c / w, 22) + 'px';
+    el.style.whiteSpace = '';
+  });
+
+  // è diganti é agar yang tertulis sama dengan yang dibaca
+  const ganti_e = () => {
+    if (!/[èÈ]/.test(kata.value)) return;
+    const p = kata.selectionStart; kata.value = kata.value.replace(/è/g, 'é').replace(/È/g, 'É'); kata.setSelectionRange(p, p);
+  };
+  let tunda;
+  const alamat = () => {
+    const u = new URL(location.href);
+    if (kata.value.trim() && kata.value.trim() !== BAWAAN) u.searchParams.set('teks', kata.value.trim()); else u.searchParams.delete('teks');
+    history.replaceState(null, '', u);
+  };
+  kata.addEventListener('input', () => { ganti_e(); tulis(); clearTimeout(tunda); tunda = setTimeout(() => { alamat(); lacak('satu_kata_ketik', { panjang: kata.value.length }); }, 800); });
+  $('tik-e').addEventListener('click', () => {
+    const a = kata.selectionStart ?? kata.value.length, b = kata.selectionEnd ?? a;
+    kata.setRangeText('é', a, b, 'end'); kata.focus(); kata.dispatchEvent(new Event('input'));
+  });
+  ucapan.addEventListener('change', () => {
+    try { localStorage.setItem('aksara-ucapan', ucapan.checked ? 'ya' : 'tidak'); } catch (e) {}
+    aturUcapan(); tulis(); lacak('ucapan_ganti', { nyala: ucapan.checked });
+  });
+
+  const kabar = pesan => {
+    document.querySelector('.kabar')?.remove();
+    const d = document.createElement('div'); d.className = 'kabar'; d.setAttribute('role', 'status'); d.textContent = pesan;
+    document.body.append(d); setTimeout(() => d.remove(), 2200);
+  };
+  const salinTeks = async t => {
+    try { await navigator.clipboard.writeText(t); return true; } catch (e) {
+      const x = document.createElement('textarea'); x.value = t; document.body.append(x); x.select();
+      const ok = document.execCommand('copy'); x.remove(); return ok;
+    }
+  };
+  // ---------- Gambar satu aksara ----------
+  const SANS_K = 'system-ui, -apple-system, "Segoe UI", sans-serif', SERIF_K = 'Georgia, "Times New Roman", serif';
+  const namaBerkas = (a, akhir) => 'aksara-' + a.p + '-' + (teks().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'kata') + akhir;
+  const unduh = (blob, nama) => {
+    const u = URL.createObjectURL(blob), l = document.createElement('a');
+    l.href = u; l.download = nama; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000);
+  };
+  // Kartu: aksara besar, kata Latin, lalu nama aksara dan alamat situs. Latar terang agar terbaca di aplikasi mana pun.
+  const gambarKartu = async a => {
+    const h = hasilKini[a.k], t = teks();
+    await document.fonts.load(`80px "${a.font}"`, h).catch(() => {});
+    const c = document.createElement('canvas'), x = c.getContext('2d');
+    const PAD = 72, MAKS = 1600;
+    let s = 132; x.font = `${s}px "${a.font}", sans-serif`;
+    let w = x.measureText(h).width; if (w > MAKS) { s *= MAKS / w; w = MAKS; }
+    x.font = `italic 44px ${SERIF_K}`; const wl = Math.min(x.measureText(t).width, MAKS);
+    const W = Math.ceil(Math.max(w, wl, 520) + 2 * PAD), tA = Math.max(s * 1.7, 150), H = Math.ceil(PAD + tA + 64 + 40 + PAD);
+    const K = 2; c.width = W * K; c.height = H * K; x.scale(K, K);
+    x.fillStyle = '#fdfcf9'; x.fillRect(0, 0, W, H);
+    x.fillStyle = a.warna; x.fillRect(0, 0, W, 8);
+    x.textAlign = 'center'; x.textBaseline = 'middle'; x.direction = a.k === 'jawi' ? 'rtl' : 'ltr';
+    x.font = `${s}px "${a.font}", sans-serif`; x.fillText(h, W / 2, PAD + tA / 2);
+    x.direction = 'ltr'; x.textBaseline = 'alphabetic';
+    x.fillStyle = '#2a2620'; x.font = `italic 44px ${SERIF_K}`; x.fillText(t, W / 2, PAD + tA + 44, MAKS);
+    x.fillStyle = '#736c62'; x.font = `600 20px ${SANS_K}`; x.fillText(`${a.nama} · aksara.terus.in`, W / 2, H - PAD + 12);
+    return new Promise(r => c.toBlob(r, 'image/png'));
+  };
+  const salinGambar = async (a, b) => {
+    b.disabled = true;
+    try {
+      if (SENTUH && navigator.canShare) {
+        const blob = await gambarKartu(a), file = new File([blob], namaBerkas(a, '.png'), { type: 'image/png' });
+        if (navigator.canShare({ files: [file] })) {
+          try { await navigator.share({ files: [file], title: `${teks()} dalam ${a.nama}` }); lacak('satu_kata_gambar_kartu', { aksara: a.k, cara: 'bagikan' }); }
+          catch (e) { if (e.name !== 'AbortError') { unduh(blob, file.name); kabar('Gambar diunduh'); } }
+          return;
+        }
+      }
+      // Safari meminta ClipboardItem dibuat langsung saat diklik, dengan isi berupa janji
+      if (window.ClipboardItem && navigator.clipboard?.write) {
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': gambarKartu(a) })]);
+          kabar('Gambar disalin. Tempel di chat atau dokumen.'); lacak('satu_kata_gambar_kartu', { aksara: a.k, cara: 'salin' }); return;
+        } catch (e) {}
+      }
+      unduh(await gambarKartu(a), namaBerkas(a, '.png')); kabar('Gambar diunduh'); lacak('satu_kata_gambar_kartu', { aksara: a.k, cara: 'unduh' });
+    } finally { b.disabled = false; }
+  };
+
+  // ---------- SVG kurva dan PNG transparan (HarfBuzz, alat bersama) ----------
+  let modEkspor = null;
+  const tataEkspor = a => {
+    const h = hasilKini[a.k], s = 200, font = `400 ${s}px "${a.font}"`;
+    const x = document.createElement('canvas').getContext('2d'); x.font = font; const w = x.measureText(h).width;
+    return { judul: `${teks()} · ${a.nama}`, lapis: [{ x: 0, y: 0, rot: 0, w, h: s * 1.6, rata: 'center', garis: 0, warna: '#000000', warnaGaris: '#000000', dua: false,
+      baris: [{ w, s, h: s * 1.6, naik: 1, runs: [{ t: h, font, w }], latin: false, garis: 0 }] }] };
+  };
+  const ekspor = async (a, jenis) => {
+    kabar('Menyiapkan berkas…');
+    try {
+      modEkspor ||= await import('/alat/ekspor-teks.js');
+      if (jenis === 'svg') { const { svg } = await modEkspor.buatSVG(tataEkspor(a)); unduh(new Blob([svg], { type: 'image/svg+xml' }), namaBerkas(a, '.svg')); }
+      else { const { blob } = await modEkspor.buatPNG(tataEkspor(a), 3000); unduh(blob, namaBerkas(a, '-transparan.png')); }
+      kabar('Berkas diunduh'); lacak('satu_kata_ekspor', { aksara: a.k, jenis });
+    } catch (e) { kabar('Berkas gagal dibuat'); }
+  };
+
+  // ---------- Menu ⋯ ----------
+  const urlFont = a => {
+    for (const sh of document.styleSheets) { let rs; try { rs = sh.cssRules; } catch (e) { continue; }
+      for (const ru of rs) if (ru instanceof CSSFontFaceRule && ru.style.getPropertyValue('font-family').replace(/["']/g, '').trim() === a.font) {
+        const m = ru.style.getPropertyValue('src').match(/url\(\s*["']?([^"')?]+)/); if (m) return m[1].replace(/\.woff2$/, '.ttf');
+      } }
+    return `/${a.p}/`;
+  };
+  const keterangan = a => {
+    const [jenis, f, induk] = TAMPIL[a.k] || ['unicode'];
+    const tautan = f ? ` <a href="${urlFont(a)}" download>Unduh font ${f}</a>` : '';
+    if (jenis === 'umum') return '<p class="ket">Teks ini tampil di hampir semua perangkat.</p>';
+    if (jenis === 'unicode') return `<p class="ket">Teks Unicode. Di sebagian HP bisa tampil sebagai kotak bila font aksara ini belum ada.${tautan}</p>`;
+    if (jenis === 'pinjam') return `<p class="ket awas">Memakai kode ${induk} di Unicode. Tanpa font ${f}, teks tampil sebagai ${induk}.${tautan}</p>`;
+    return `<p class="ket awas">Aksara ini belum ada di Unicode. Teksnya hanya tampil bila penerima memasang font ${f}. Untuk dibagikan, pakai gambar.${tautan}</p>`;
+  };
+  const menu = document.createElement('div'); menu.className = 'menu'; menu.setAttribute('role', 'menu'); menu.hidden = true; document.body.append(menu);
+  let pemicu = null;
+  const tutupMenu = (fokus) => { if (menu.hidden) return; menu.hidden = true; pemicu?.setAttribute('aria-expanded', 'false'); if (fokus) pemicu?.focus(); pemicu = null; };
+  const bukaMenu = (b, a) => {
+    if (pemicu === b) return tutupMenu();
+    tutupMenu(); pemicu = b; b.setAttribute('aria-expanded', 'true');
+    menu.dataset.k = a.k;
+    menu.innerHTML = `<button type="button" role="menuitem" data-aksi="png">Unduh PNG <small>kartu</small></button>` +
+      `<button type="button" role="menuitem" data-aksi="transparan">Unduh PNG transparan <small>hitam</small></button>` +
+      `<button type="button" role="menuitem" data-aksi="svg">Unduh SVG kurva <small>untuk cetak</small></button><hr>` +
+      `<button type="button" role="menuitem" data-aksi="teks">Salin teks</button>` + keterangan(a);
+    menu.hidden = false;
+    const r = b.getBoundingClientRect(), mw = menu.offsetWidth, mh = menu.offsetHeight;
+    const kiri = Math.min(Math.max(12, r.right - mw), document.documentElement.clientWidth - mw - 12);
+    const atas = r.bottom + 6 + mh > innerHeight && r.top - mh - 6 > 0 ? r.top - mh - 6 : r.bottom + 6;
+    menu.style.left = kiri + scrollX + 'px'; menu.style.top = atas + scrollY + 'px';
+    menu.querySelector('button').focus();
+  };
+  menu.addEventListener('click', async e => {
+    const b = e.target.closest('button[data-aksi]'); if (!b) return;
+    const a = SEMUA.find(x => x.k === menu.dataset.k), aksi = b.dataset.aksi;
+    tutupMenu(true);
+    if (aksi === 'png') { unduh(await gambarKartu(a), namaBerkas(a, '.png')); kabar('Gambar diunduh'); lacak('satu_kata_gambar_kartu', { aksara: a.k, cara: 'menu' }); }
+    else if (aksi === 'teks') { if (await salinTeks(hasilKini[a.k])) kabar(`Teks ${a.nama} disalin`); lacak('satu_kata_salin', { aksara: a.k }); }
+    else ekspor(a, aksi);
+  });
+  menu.addEventListener('keydown', e => {
+    const bs = [...menu.querySelectorAll('button')], i = bs.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); bs[(i + 1) % bs.length].focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); bs[(i - 1 + bs.length) % bs.length].focus(); }
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') tutupMenu(true); });
+  document.addEventListener('click', e => { if (!menu.hidden && !menu.contains(e.target) && !e.target.closest('.lagi')) tutupMenu(); });
+  addEventListener('resize', () => tutupMenu());
+  hasil.addEventListener('click', e => {
+    const b = e.target.closest('.gambar, .lagi'); if (!b) return;
+    const a = SEMUA.find(x => x.k === b.closest('.kartu').dataset.k);
+    if (b.classList.contains('lagi')) bukaMenu(b, a); else salinGambar(a, b);
+  });
+  hasil.addEventListener('click', e => { const a = e.target.closest('.tindak a'); if (a) lacak('satu_kata_buka', { aksara: a.closest('.kartu').dataset.k }); });
+
+  $('bagikan').addEventListener('click', async () => {
+    alamat();
+    const url = location.href, judul = `${teks()} dalam 25 aksara Nusantara`;
+    lacak('satu_kata_bagikan');
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: judul, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    if (await salinTeks(url)) kabar('Tautan disalin');
+  });
+
+  // ---------- Gambar ----------
+  // Poster selalu bertema terang. Kata pendek: kisi 5 × 5; kata panjang: daftar satu kolom agar aksara tetap terbaca.
+  const W = 1200, PAD = 60, SKALA = 2;
+  const SERIF = 'Georgia, "Times New Roman", serif', SANS = 'system-ui, -apple-system, "Segoe UI", sans-serif';
+  const kotakBulat = (x, a, b, w, h, r) => { x.beginPath(); x.roundRect(a, b, w, h, r); };
+  const ukuran = (x, a, t, maks, lebar) => {
+    x.font = `100px "${a.font}", sans-serif`;
+    const w = x.measureText(t).width || 1;
+    return Math.min(maks, 100 * lebar / w);
+  };
+  const buatGambar = async () => {
+    const t = teks();
+    await Promise.all(SEMUA.map(a => document.fonts.load(`40px "${a.font}"`, hasilKini[a.k] || 'a').catch(() => {})));
+    const kv = $('kanvas'), x = kv.getContext('2d');
+    const KOL = 5, GAP = 14, cw = (W - 2 * PAD - (KOL - 1) * GAP) / KOL, ch = 150;
+    const kisi = SEMUA.every(a => !hasilKini[a.k] || ukuran(x, a, hasilKini[a.k], 40, cw - 28) >= 20);
+    const ATAS = 210, rh = kisi ? ch : 76, baris = kisi ? Math.ceil(SEMUA.length / KOL) : SEMUA.length;
+    const H = ATAS + baris * rh + (baris - 1) * (kisi ? GAP : 0) + 110;
+    kv.width = W * SKALA; kv.height = H * SKALA; x.setTransform(SKALA, 0, 0, SKALA, 0, 0);
+    x.fillStyle = '#efeae1'; x.fillRect(0, 0, W, H);
+    x.textBaseline = 'alphabetic'; x.textAlign = 'left'; x.direction = 'ltr';
+    x.fillStyle = '#736c62'; x.font = `600 15px ${SANS}`; x.letterSpacing = '2px'; x.fillText('AKSARA.TERUS.IN', PAD, PAD + 14); x.letterSpacing = '0px';
+    x.fillStyle = '#2a2620'; let fs = 68; x.font = `italic 400 ${fs}px ${SERIF}`;
+    const lw = x.measureText(t).width; if (lw > W - 2 * PAD) { fs *= (W - 2 * PAD) / lw; x.font = `italic 400 ${fs}px ${SERIF}`; }
+    x.fillText(t, PAD, PAD + 30 + fs * .8);
+    x.fillStyle = '#736c62'; x.font = `400 22px ${SERIF}`; x.fillText('dalam 25 aksara Nusantara', PAD, ATAS - 30);
+    SEMUA.forEach((a, i) => {
+      const h = hasilKini[a.k] || '';
+      let bx, by, bw, bh;
+      if (kisi) { bx = PAD + (i % KOL) * (cw + GAP); by = ATAS + Math.floor(i / KOL) * (ch + GAP); bw = cw; bh = ch; }
+      else { bx = PAD; by = ATAS + i * rh; bw = W - 2 * PAD; bh = rh; }
+      x.direction = 'ltr';
+      if (kisi) {
+        kotakBulat(x, bx, by, bw, bh, 16); x.fillStyle = '#fdfcf9'; x.fill(); x.strokeStyle = '#e5dfd4'; x.lineWidth = 1; x.stroke();
+        x.fillStyle = '#2a2620'; x.font = `600 14px ${SANS}`; x.textAlign = 'center';
+        x.fillText(a.nama, bx + bw / 2, by + bh - 20, bw - 20);
+        const s = ukuran(x, a, h, 40, bw - 28);
+        x.font = `${s}px "${a.font}", sans-serif`; x.fillStyle = a.warna; x.textBaseline = 'middle';
+        if (a.k === 'jawi') x.direction = 'rtl';
+        x.fillText(h, bx + bw / 2, by + 62);
+        x.textBaseline = 'alphabetic';
+      } else {
+        if (i) { x.strokeStyle = '#ddd5c7'; x.lineWidth = 1; x.beginPath(); x.moveTo(bx, by); x.lineTo(bx + bw, by); x.stroke(); }
+        x.fillStyle = '#2a2620'; x.font = `600 16px ${SANS}`; x.textAlign = 'left'; x.fillText(a.nama, bx, by + bh / 2 + 6, 210);
+        const s = ukuran(x, a, h, 34, bw - 240);
+        x.font = `${s}px "${a.font}", sans-serif`; x.fillStyle = a.warna; x.textBaseline = 'middle';
+        if (a.k === 'jawi') { x.direction = 'rtl'; x.textAlign = 'right'; x.fillText(h, bx + bw, by + bh / 2); }
+        else x.fillText(h, bx + 240, by + bh / 2);
+        x.textBaseline = 'alphabetic';
+      }
+    });
+    x.direction = 'ltr'; x.textAlign = 'left'; x.fillStyle = '#736c62'; x.font = `400 17px ${SANS}`;
+    x.fillText('Tulis namamu dalam 25 aksara: aksara.terus.in/satu-kata', PAD, H - 50);
+    return new Promise(r => kv.toBlob(r, 'image/png'));
+  };
+  $('simpan').addEventListener('click', async () => {
+    const b = $('simpan'); b.disabled = true;
+    try {
+      const blob = await buatGambar();
+      const nama = 'aksara-' + (teks().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'kata') + '.png';
+      const file = new File([blob], nama, { type: 'image/png' });
+      lacak('satu_kata_gambar');
+      if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: `${teks()} dalam 25 aksara Nusantara` }); return; } catch (e) { if (e.name === 'AbortError') return; }
+      }
+      const u = URL.createObjectURL(blob), a = document.createElement('a');
+      a.href = u; a.download = nama; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000);
+      kabar('Gambar disimpan');
+    } catch (e) { kabar('Gambar gagal dibuat'); }
+    finally { b.disabled = false; }
+  });
+
+  // Kotak ketik menempel di atas saat digulir
+  const alat = $('alat');
+  new IntersectionObserver(([e]) => alat.classList.toggle('lekat', e.intersectionRatio < 1), { threshold: [1], rootMargin: '-1px 0px 0px 0px' }).observe(alat);
+
+  const awal = new URLSearchParams(location.search).get('teks');
+  if (awal) { kata.value = awal.slice(0, 80); ganti_e(); }
+  aturUcapan(); tulis();
+  document.fonts.ready.then(pas); addEventListener('resize', pas);
+}
+</script>
+<a class="traktir" href="https://saweria.co/terusin" target="_blank" rel="noopener" aria-label="Jika tool ini bermanfaat, silakan donasi seikhlasnya di Saweria (tab baru)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg><span>Jika tool ini bermanfaat,<br>silakan donasi seikhlasnya.</span></a>
+<script src="/alat/lapor.js" defer></script>
+</body>
+</html>

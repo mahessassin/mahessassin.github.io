@@ -31,7 +31,7 @@ const bacaWajah = () => {
       if (r.cssRules && !(r instanceof CSSFontFaceRule)) { try { jelajah(r.cssRules, base); } catch (e) {} continue; }
       if (!(r instanceof CSSFontFaceRule)) continue;
       const st = r.style, src = st.getPropertyValue('src');
-      const m = src.match(/url\(\s*["']?([^"')]+\.woff2?)["']?\s*\)/i) || src.match(/url\(\s*["']?([^"')]+)["']?\s*\)/i);
+      const m = src.match(/url\(\s*["']?([^"')]+\.woff2?)(?:\?[^"')]*)?["']?\s*\)/i) || src.match(/url\(\s*["']?([^"')?]+)[^"')]*["']?\s*\)/i);
       if (!m) continue;
       const berat = (st.getPropertyValue('font-weight') || '400').trim().split(/\s+/).map(v => v === 'normal' ? 400 : v === 'bold' ? 700 : +v);
       const ukuran = st.getPropertyValue('size-adjust');
@@ -40,7 +40,8 @@ const bacaWajah = () => {
         gaya: /italic|oblique/.test(st.getPropertyValue('font-style')) ? 'italic' : 'normal',
         berat: [berat[0] || 400, berat[1] || berat[0] || 400],
         // Font aksara disalin juga dalam TTF di sebelah WOFF2-nya (HarfBuzz tidak membaca WOFF2)
-        url: new URL(m[1], base).href.replace(/\.woff2?$/i, '.ttf'),
+        // ?v=… (penanda versi dari versi.py) dibuang: TTF punya sidiknya sendiri dan HarfBuzz hanya butuh berkasnya
+        url: new URL(m[1], base).href.replace(/[?#].*$/, '').replace(/\.woff2?$/i, '.ttf'),
         rentang: rentangUnicode(st.getPropertyValue('unicode-range')),
         skala: ukuran && ukuran.trim().endsWith('%') ? parseFloat(ukuran) / 100 : 1
       });
