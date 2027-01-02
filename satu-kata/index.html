@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <!-- aksara.terus.in · © 2026 Mahesa Muhammad Elba -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Satu Kata, 26 Aksara: Tulis Namamu dalam Semua Aksara Nusantara</title>
-<meta name="description" content="Ketik nama atau kata sekali, lalu lihat tulisannya dalam 26 aksara Nusantara sekaligus: Sunda, Jawa, Bali, Batak, Lontara, Jawi, Lampung, Gayo, Hangeul Cia-Cia, dan lainnya. Simpan sebagai gambar dan bagikan.">
+<title>Satu Kata, 27 Aksara: Tulis Namamu dalam Semua Aksara Nusantara</title>
+<meta name="description" content="Ketik nama atau kata sekali, lalu lihat tulisannya dalam 27 aksara Nusantara sekaligus: Sunda, Jawa, Bali, Batak, Lontara, Jawi, Lampung, Gayo, Hangeul Cia-Cia, dan lainnya. Simpan sebagai gambar dan bagikan.">
 <meta name="author" content="Mahesa Muhammad Elba">
 <meta name="theme-color" content="#efeae1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1814" media="(prefers-color-scheme: dark)">
@@ -16,16 +16,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aksara.terus.in">
 <meta property="og:locale" content="id_ID">
-<meta property="og:title" content="Satu Kata, 26 Aksara">
-<meta property="og:description" content="Tulis namamu sekali, lihat hasilnya dalam 26 aksara Nusantara. Simpan sebagai gambar dan bagikan.">
+<meta property="og:title" content="Satu Kata, 27 Aksara">
+<meta property="og:description" content="Tulis namamu sekali, lihat hasilnya dalam 27 aksara Nusantara. Simpan sebagai gambar dan bagikan.">
 <meta property="og:url" content="https://aksara.terus.in/satu-kata/">
 <meta property="og:image" content="https://aksara.terus.in/og.png?v=30">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Aksara Nusantara: nama dua puluh enam aksara ditulis dalam aksaranya masing-masing">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Satu Kata, 26 Aksara">
-<meta name="twitter:description" content="Tulis namamu sekali, lihat hasilnya dalam 26 aksara Nusantara.">
+<meta name="twitter:title" content="Satu Kata, 27 Aksara">
+<meta name="twitter:description" content="Tulis namamu sekali, lihat hasilnya dalam 27 aksara Nusantara.">
 <meta name="twitter:image" content="https://aksara.terus.in/og.png?v=30">
 <style>
 @font-face{font-family:'Sunda Pasangan';src:url('/sunda/fonts/SundaPasanganVariable.woff2?v=fe846cd6') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+20,U+A0,U+200C,U+200D,U+25CC,U+1B80-1BBF,U+1CC0-1CC7}
@@ -114,6 +114,9 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 @font-face{font-family:'Aksara Ogan';src:url('/ogan/fonts/Baturaja-Regular.woff2?v=44a4a4c7') format('woff2');font-weight:400 700;font-display:swap;size-adjust:140%;unicode-range:U+E300-E37F}
 .aks[lang="pse-Qaaa"]{font-family:'Aksara Ogan',sans-serif}
 .ogan{--aksen:light-dark(#9b2c2c,#f2a3a0)}
+@font-face{font-family:'Aksara Ulu';src:url('/ulu/fonts/Dempo-Regular.woff2?v=891a2ae2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+25CC,U+A930-A94C,U+A94F-A953}
+.aks[lang="pse-Rjng"]{font-family:'Aksara Ulu',sans-serif}
+.ulu{--aksen:light-dark(#2f6b3a,#8fd19a)}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
 [hidden]{display:none!important}
@@ -190,13 +193,13 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
 <body>
 <header><div class="wrap">
   <a class="pulang" href="/">← aksara.terus.in</a>
-  <h1>Satu kata, <i>26 aksara</i></h1>
+  <h1>Satu kata, <i>27 aksara</i></h1>
   <p class="lead">Tulis nama atau kata sekali, lalu lihat tulisannya dalam semua aksara Nusantara di situs ini. Simpan hasilnya sebagai gambar untuk dibagikan.</p>
 </div></header>
 <main><div class="wrap">
   <div class="alat" id="alat">
     <label class="ketik"><span class="sr" hidden>Kata atau nama</span>
-      <input type="search" id="kata" value="Nusantara" maxlength="80" placeholder="Tulis nama atau kata" aria-label="Kata atau nama yang ditulis dalam 26 aksara" autocomplete="off" spellcheck="false" enterkeyhint="done">
+      <input type="search" id="kata" value="Nusantara" maxlength="80" placeholder="Tulis nama atau kata" aria-label="Kata atau nama yang ditulis dalam 27 aksara" autocomplete="off" spellcheck="false" enterkeyhint="done">
       <button type="button" id="tik-e" title="Sisipkan é (e seperti pada kata sate)" aria-label="Sisipkan huruf é">é</button>
     </label>
     <label class="pilih" title="Dua vokal yang bertemu disambung bunyi y atau w: setiap → setiyap, keluarga → keluwarga"><input type="checkbox" id="ucapan"> Sesuai ucapan</label>
@@ -242,6 +245,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
 <script src="/kawi/transliterasi.js"></script>
 <script src="/jawi/transliterasi.js"></script>
 <script src="/ogan/transliterasi.js"></script>
+<script src="/ulu/transliterasi.js"></script>
 <script>
 {
   // [kelas, jalur, modul, lang, nama, daerah, spasi bawaan halaman, warna aksen terang, keluarga font]
@@ -253,6 +257,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       ['incung', 'incung', 'Incung', 'kvr-Rjng', 'Aksara Incung', 'Kerinci, Jambi', true, '#a8530f', 'Aksara Incung'],
       ['rejang', 'rejang', 'Rejang', 'rej-Rjng', 'Aksara Rejang', 'Rejang, Bengkulu', true, '#1d6a72', 'Aksara Rejang'],
       ['ogan', 'ogan', 'Ogan', 'pse-Qaaa', 'Aksara Ogan', 'Ogan, Sumatra Selatan', true, '#9b2c2c', 'Aksara Ogan'],
+      ['ulu', 'ulu', 'Ulu', 'pse-Rjng', 'Aksara Ulu', 'Hulu Sumatra Selatan', true, '#2f6b3a', 'Aksara Ulu'],
       ['lampung', 'lampung', 'Lampung', 'ljp-Qaaa', 'Aksara Lampung', 'Lampung', true, '#8a5a00', 'Aksara Lampung']]],
     ['Jawa dan Bali', [
       ['sunda', 'sunda', 'Sunda', 'su-Sund', 'Aksara Sunda', 'Jawa Barat dan Banten', true, '#4d7c5f', 'Sunda Pasangan'],
@@ -288,7 +293,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
     sunda: ['unicode', 'Sunda Pasangan'], jawa: ['unicode', 'Noto Sans Javanese'], bali: ['unicode', 'Noto Sans Balinese'],
     batak: ['unicode', 'Noto Sans Batak'], rejang: ['unicode', 'Noto Sans Rejang'], lontara: ['unicode', 'Noto Sans Buginese'],
     burung: ['unicode', 'Noto Serif Makasar'], kawi: ['unicode', 'Noto Sans Kawi'],
-    incung: ['pinjam', 'Tanjung Tanah', 'aksara Rejang'], sundakuno: ['pinjam', 'Pakuan', 'aksara Sunda baku'],
+    incung: ['pinjam', 'Tanjung Tanah', 'aksara Rejang'], ulu: ['pinjam', 'Dempo', 'aksara Rejang'], sundakuno: ['pinjam', 'Pakuan', 'aksara Sunda baku'],
     pallawa: ['pinjam', 'Yupa', 'aksara Kawi'], bilang: ['pinjam', 'Elong Maliung', 'Lontara biasa'],
     sumbawa: ['pinjam', 'Lawas', 'Lontara'], bima: ['pinjam', 'Sangaji Kai', 'Lontara'], lota: ['pinjam', 'Kelimutu', 'Lontara'],
     gayo: ['pua', 'Lut Tawar'], minang: ['pua', 'Tambo Alam'], lampung: ['pua', 'Pesagi'], kanayatn: ['pua', 'Adil Talino'],
@@ -496,7 +501,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
 
   $('bagikan').addEventListener('click', async () => {
     alamat();
-    const url = location.href, judul = `${teks()} dalam 26 aksara Nusantara`;
+    const url = location.href, judul = `${teks()} dalam 27 aksara Nusantara`;
     lacak('satu_kata_bagikan');
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: judul, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
     if (await salinTeks(url)) kabar('Tautan disalin');
@@ -527,7 +532,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
     x.fillStyle = '#2a2620'; let fs = 68; x.font = `italic 400 ${fs}px ${SERIF}`;
     const lw = x.measureText(t).width; if (lw > W - 2 * PAD) { fs *= (W - 2 * PAD) / lw; x.font = `italic 400 ${fs}px ${SERIF}`; }
     x.fillText(t, PAD, PAD + 30 + fs * .8);
-    x.fillStyle = '#736c62'; x.font = `400 22px ${SERIF}`; x.fillText('dalam 26 aksara Nusantara', PAD, ATAS - 30);
+    x.fillStyle = '#736c62'; x.font = `400 22px ${SERIF}`; x.fillText('dalam 27 aksara Nusantara', PAD, ATAS - 30);
     SEMUA.forEach((a, i) => {
       const h = hasilKini[a.k] || '';
       let bx, by, bw, bh;
@@ -554,7 +559,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       }
     });
     x.direction = 'ltr'; x.textAlign = 'left'; x.fillStyle = '#736c62'; x.font = `400 17px ${SANS}`;
-    x.fillText('Tulis namamu dalam 26 aksara: aksara.terus.in/satu-kata', PAD, H - 50);
+    x.fillText('Tulis namamu dalam 27 aksara: aksara.terus.in/satu-kata', PAD, H - 50);
     return new Promise(r => kv.toBlob(r, 'image/png'));
   };
   $('simpan').addEventListener('click', async () => {
@@ -565,7 +570,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       const file = new File([blob], nama, { type: 'image/png' });
       lacak('satu_kata_gambar');
       if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
-        try { await navigator.share({ files: [file], title: `${teks()} dalam 26 aksara Nusantara` }); return; } catch (e) { if (e.name === 'AbortError') return; }
+        try { await navigator.share({ files: [file], title: `${teks()} dalam 27 aksara Nusantara` }); return; } catch (e) { if (e.name === 'AbortError') return; }
       }
       const u = URL.createObjectURL(blob), a = document.createElement('a');
       a.href = u; a.download = nama; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000);
