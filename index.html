@@ -19,13 +19,13 @@
 <meta property="og:title" content="Alih Aksara Nusantara">
 <meta property="og:description" content="Alat alih aksara dan font aksara Nusantara. Aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, Jawi, Minangkabau, dan Pallawa.">
 <meta property="og:url" content="https://aksara.terus.in/">
-<meta property="og:image" content="https://aksara.terus.in/og.png?v=32">
+<meta property="og:image" content="https://aksara.terus.in/og.png?v=33">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Aksara Nusantara: nama dua puluh tujuh aksara ditulis dalam aksaranya masing-masing">
+<meta property="og:image:alt" content="Aksara Nusantara: nama dua puluh delapan aksara ditulis dalam aksaranya masing-masing">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Alih Aksara Nusantara">
-<meta name="twitter:description" content="Alih aksara Latin ke dua puluh tujuh aksara di Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis di browser.">
+<meta name="twitter:description" content="Alih aksara Latin ke dua puluh delapan aksara di Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis di browser.">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -54,7 +54,7 @@
   {
    "@type": "ItemList",
    "name": "Alat alih aksara Nusantara",
-   "numberOfItems": 27,
+   "numberOfItems": 28,
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -649,6 +649,28 @@
        "@id": "https://aksara.terus.in/#pembuat"
       }
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "item": {
+      "@type": "WebApplication",
+      "name": "Alih aksara Bima Kuno",
+      "url": "https://aksara.terus.in/bima-kuno/",
+      "description": "Aksara Bima kuno (Mbojo) dari Bima dan Dompu dengan hurufnya yang melengkung: huruf bha, dha, mba, nda, ngga, mpa, nta, nca, bentuk huruf mati, tanda huruf ganda, dan tanda kata ulang. Belum ada di Unicode, jadi ditampilkan dengan font Tambora yang dijiplak dari bagan suku kata aksara Bima kuno, lengkap dengan kata-kata Bima, pembuat gambar, dan dokumen.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "id",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "IDR"
+      },
+      "author": {
+       "@id": "https://aksara.terus.in/#pembuat"
+      }
+     }
     }
    ]
   }
@@ -689,6 +711,8 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .aks[lang="kvr-Rjng"]{font-family:'Aksara Incung',sans-serif}
 @font-face{font-family:'Aksara Bima';src:url('/bima/fonts/SangajiKai-Regular.woff2?v=eda20fd1') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE01}
 .aks[lang="bhp-Bugi"]{font-family:'Aksara Bima',sans-serif}
+@font-face{font-family:'Aksara Bima Kuno';src:url('/bima-kuno/fonts/Tambora-Regular.woff2?v=19ee8569') format('woff2');font-weight:400 700;font-display:swap;size-adjust:115%;unicode-range:U+25CC,U+E380-E3A6}
+.aks[lang="bhp-Qaaa"]{font-family:'Aksara Bima Kuno',sans-serif}
 @font-face{font-family:'Aksara Kanayatn';src:url('/kanayatn/fonts/AdilTalino-Regular.woff2?v=ee3c4efd') format('woff2');font-weight:400 700;font-display:swap;size-adjust:125%;unicode-range:U+E100-E12F}
 .aks[lang="knx"]{font-family:'Aksara Kanayatn',sans-serif}
 @font-face{font-family:'Aksara Bilang';src:url('/bilang/fonts/ElongMaliung-Regular.woff2?v=db82ff45') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+25CC,U+1A00-1A15,U+1A17-1A1B,U+1A1E-1A1F}
@@ -718,6 +742,7 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var
 .pallawa{--aksen:light-dark(#5b3f8c,#c4aef0)}
 .incung{--aksen:light-dark(#a8530f,#f2a865)}
 .bima{--aksen:light-dark(#1f5f8b,#8fc3ea)}
+.bima-kuno{--aksen:light-dark(#2f3778,#aab3f2)}
 .kanayatn{--aksen:light-dark(#1e7046,#86d4a6)}
 .bilang{--aksen:light-dark(#3f4c5a,#b8c6d4)}
 .sumbawa{--aksen:light-dark(#9e2b4b,#f39ab3)}
@@ -827,8 +852,8 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
   <div>
     <p class="salam">aksara.terus.in</p>
     <h1>Aksara <i>Nusantara</i></h1>
-    <p class="lead">Alih aksara Latin ke dua puluh tujuh aksara di Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
-    <a class="ajak" href="/satu-kata/">Tulis namamu dalam 27 aksara <span aria-hidden="true">→</span></a>
+    <p class="lead">Alih aksara Latin ke dua puluh delapan aksara di Nusantara, lengkap dengan pembuat gambar dan dokumen. Gratis dan berjalan di browser.</p>
+    <a class="ajak" href="/satu-kata/">Tulis namamu dalam 28 aksara <span aria-hidden="true">→</span></a>
   </div>
   <div class="putar" role="region" aria-label="Nama tiap aksara dalam tulisannya sendiri">
     <div class="daftar-putar">
@@ -845,6 +870,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       <a class="butir pallawa" href="/pallawa/"><span class="aks" lang="sa-Kawi">𑼄𑼒𑽂𑼱𑼬 𑼦𑼭𑽂𑼭𑼮</span><small>Aksara Pallawa →</small></a>
       <a class="butir incung" href="/incung/"><span class="aks" lang="kvr-Rjng">ꥆꤰ꥓ꤼꤽ ꥆꥇꤻ꥓ꤹꥈꥏ</span><small>Aksara Incung →</small></a>
       <a class="butir bima" href="/bima/"><span class="aks" lang="bhp-Bugi">ᨕᨀᨛᨔᨑ ᨅᨗᨆ</span><small>Aksara Bima →</small></a>
+      <a class="butir bima-kuno" href="/bima-kuno/"><span class="aks" lang="bhp-Qaaa"> </span><small>Aksara Bima Kuno →</small></a>
       <a class="butir kanayatn" href="/kanayatn/"><span class="aks" lang="knx"> </span><small>Aksara Kanayatn →</small></a>
       <a class="butir bilang" href="/bilang/"><span class="aks" lang="bug-x-bilang">ᨒᨚᨈᨑ ᨅᨗᨒ-ᨅᨗᨒ</span><small>Lontara Bilang-bilang →</small></a>
       <a class="butir sumbawa" href="/sumbawa/"><span class="aks" lang="smw-Bugi">ᨔᨈᨙᨑ ᨍᨚᨊᨛᨈᨒᨛ</span><small>Satera Jontal →</small></a>
@@ -860,7 +886,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       <a class="butir ogan" href="/ogan/"><span class="aks" lang="pse-Qaaa"> </span><small>Aksara Ogan →</small></a>
       <a class="butir ulu" href="/ulu/"><span class="aks" lang="pse-Rjng">ꥆꤰ꥓ꤼꤽ ꥆꥈꤾꥈ</span><small>Aksara Ulu →</small></a>
     </div>
-    <div class="kendali"><button type="button" id="sebelum" aria-label="Aksara sebelumnya">‹</button><span id="urutan" aria-live="off">1 / 27</span><button type="button" id="sesudah" aria-label="Aksara berikutnya">›</button></div>
+    <div class="kendali"><button type="button" id="sebelum" aria-label="Aksara sebelumnya">‹</button><span id="urutan" aria-live="off">1 / 28</span><button type="button" id="sesudah" aria-label="Aksara berikutnya">›</button></div>
   </div>
 </div></header>
 <main><div class="wrap">
@@ -1011,7 +1037,7 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
     </div>
   </section>
   <section class="wilayah" id="nusa-tenggara" aria-labelledby="nusa-tenggara-judul">
-    <h2 id="nusa-tenggara-judul">Nusa Tenggara <small>3</small></h2>
+    <h2 id="nusa-tenggara-judul">Nusa Tenggara <small>4</small></h2>
     <div class="daftar">
       <a class="kartu sumbawa" href="/sumbawa/" data-cari="satera jontal sumbawa, ntb satera jontal samawa nusa tenggara barat sumbawa">
         <span class="aks" lang="smw-Bugi" aria-hidden="true">ᨔᨈᨙᨑ ᨍᨚᨊᨛᨈᨒᨛ</span>
@@ -1024,6 +1050,12 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
         <h3>Aksara Bima</h3>
         <p>Bima (Mbojo), NTB</p>
         <span class="tanda-tanda"><span class="tanda">Belajar</span><span class="tanda">Font khusus</span></span>
+      </a>
+      <a class="kartu bima-kuno" href="/bima-kuno/" data-cari="aksara bima kuno mbojo kuno bima dompu ntb nusa tenggara barat tembe tambora">
+        <span class="aks" lang="bhp-Qaaa" aria-hidden="true"> </span>
+        <h3>Aksara Bima Kuno</h3>
+        <p>Bima dan Dompu, NTB</p>
+        <span class="tanda-tanda"><span class="tanda">Font khusus</span></span>
       </a>
       <a class="kartu lota" href="/lota/" data-cari="aksara lota ende, flores, ntt flores nusa tenggara timur lota">
         <span class="aks" lang="end-Bugi" aria-hidden="true">ᨒᨚᨈ ᨕᨙᨋᨙ</span>
@@ -1114,6 +1146,8 @@ a.traktir span{font-size:13px;line-height:1.3;padding:7px 0}
       <dd>Aksara bahasa Sumbawa dari Tana Samawa, Pulau Sumbawa bagian barat, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Lawas, turunan font SateraJontal 2 karya Ridwan Maulana, lengkap dengan tanda vokal, tanda pemati, huruf serapan, ragam Ano Rawi dan Ano Siyop, kata-kata Sumbawa, pembuat gambar, dan dokumen.</dd>
       <dt><a href="/bima/">Aksara Bima</a></dt>
       <dd>Aksara Mbojo dari Bima dan Dompu, Sumbawa bagian timur, kerabat aksara Lontara. Belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Sangaji Kai, turunan font Bima Baru karya Ridwan Maulana, lengkap dengan tanda pemati, kata-kata Bima, pembuat gambar, dan dokumen.</dd>
+      <dt><a href="/bima-kuno/">Aksara Bima Kuno</a></dt>
+      <dd>Aksara Bima kuno (Mbojo) dari Bima dan Dompu dengan hurufnya yang melengkung: huruf bha, dha, mba, nda, ngga, mpa, nta, nca, bentuk huruf mati, tanda huruf ganda, dan tanda kata ulang. Belum ada di Unicode, jadi ditampilkan dengan font Tambora yang dijiplak dari bagan suku kata aksara Bima kuno, lengkap dengan kata-kata Bima, pembuat gambar, dan dokumen.</dd>
       <dt><a href="/lota/">Aksara Lota</a></dt>
       <dd>Aksara bahasa Ende dari pesisir Flores, Nusa Tenggara Timur. <i>Lota</i> berarti daun lontar. Kerabat aksara Lontara yang belum ada di Unicode, jadi ditulis dengan kode Lontara dan ditampilkan dengan font Kelimutu, turunan font LotaEnde karya Ridwan Maulana, lengkap dengan tanda vokal, tanda pemati, huruf gugus sengau, huruf khusus bahasa Ende, kata-kata Ende, pembuat gambar, dan dokumen.</dd>
       <dt><a href="/alifuru/">Aksara Alifuru</a></dt>
